@@ -206,6 +206,23 @@ class SearchIngredientAlternativesTest(unittest.TestCase):
                 self.assertEqual(self.parser.extract_ingredients_from_recipe([line])["ingredients_all_set"], {name})
                 self.assertEqual(self.parser.parse_query(name)["ingredients_all_set"], {name})
 
+    def test_missing_space_correction_is_available_only_after_selection(self):
+        cases = (("minyakwijen", "minyak wijen"), ("bawangmerah", "bawang merah"))
+        for typo, target in cases:
+            with self.subTest(typo=typo):
+                raw = ["pisang", target]
+                query = f"pisang, {typo}"
+                before, _ = self.search_frame(raw, query)
+                offered = next((item["candidates"] for item in before.attrs["suggestions"]
+                                if item["original"] == typo), [])
+                self.assertIn(target, offered[:3])
+                self.assertEqual(before.attrs["resolved_query"], query)
+                self.assertEqual(before.iloc[0]["Match%"], 50.0)
+                after, _ = self.search_frame(raw, query, ingredient_choices={typo: target})
+                self.assertEqual(after.iloc[0]["Match%"], 100.0)
+                absent, _ = self.search_frame(["pisang"], query)
+                self.assertEqual(absent.attrs["suggestions"], [])
+
     def test_typo_choice_matches_the_clean_ingredient_query(self):
         for typo, target in (("dagng sapi", "daging sapi"), ("daun slaam", "daun salam")):
             with self.subTest(typo=typo):
