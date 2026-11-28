@@ -143,6 +143,8 @@ class SearchIngredientAlternativesTest(unittest.TestCase):
             "keju [opsional untuk taburan dan aroma]",
             "keju [OPTIONAL untuk taburan + aroma atau tekstur]",
             "keju [bisa diskip kalau ingin aroma dan rasa ringan]",
+            "keju [opsional untuk taburan dan simpan di plastik]",
+            "keju [opsional jika suka\ndan ingin aroma]",
         ):
             with self.subTest(note=note):
                 raw = ["pisang", f"{note} dan telur"]
