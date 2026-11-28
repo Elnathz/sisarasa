@@ -138,6 +138,26 @@ class SearchIngredientAlternativesTest(unittest.TestCase):
         self.assertEqual(result["Missing Core"], "-")
         self.assertIn("tidak ada bahan inti wajib", printed)
 
+    def test_bracketed_optional_notes_keep_internal_separators_out_of_ingredients(self):
+        for note in (
+            "keju [opsional untuk taburan dan aroma]",
+            "keju [OPTIONAL untuk taburan + aroma atau tekstur]",
+            "keju [bisa diskip kalau ingin aroma dan rasa ringan]",
+        ):
+            with self.subTest(note=note):
+                raw = ["pisang", f"{note} dan telur"]
+                entities = self.parser.extract_ingredients_from_recipe(raw)
+                self.assertEqual(entities["ingredients_all_set"], {"pisang", "keju", "telur"})
+                result, _ = self.search(raw, "pisang")
+                self.assertEqual(result["Match%"], 50.0)
+                self.assertEqual(result["Missing Core"], "telur")
+                result, _ = self.search(raw, "pisang, telur")
+                self.assertEqual(result["Match%"], 100.0)
+                self.assertEqual(result["Missing Core"], "-")
+
+        result, _ = self.search(["pisang", "mentega [atau margarin]"], "pisang, margarin")
+        self.assertEqual(result["Match%"], 100.0)
+
     def test_coverage_label_explains_that_quantities_were_not_checked(self):
         result, printed = self.search(["200 g pisang"], "10 g pisang")
         self.assertEqual(result["Match%"], 100.0)
