@@ -26,6 +26,7 @@ DEFINITIONS = {
 def load_demo(notebook, parser):
     namespace = {
         "PARSER": parser, "pd": pd, "Dict": Dict, "List": List,
+        "IndonesianIngredientParser": type(parser),
         "Optional": Optional, "Tuple": Tuple,
     }
     for cell in notebook["cells"]:
@@ -70,6 +71,7 @@ def evaluate_case(case, parser, demo):
                                          ingredient_choices=choices)
     actual = result.iloc[0]
     actual_missing = [] if actual["Missing Core"] == "-" else actual["Missing Core"].split(", ")
+    actual_coverage = float(actual["Match%"])
     expected_groups = sorted([[ANCHOR], *[sorted(group) for group in case["required"]]])
     expected_missing = sorted(" atau ".join(group) for group in expected_groups if not stock.intersection(group))
     expected_coverage = round(100 * (len(expected_groups) - len(expected_missing)) / len(expected_groups), 1)
@@ -78,7 +80,7 @@ def evaluate_case(case, parser, demo):
         "names_exact": names == sorted(set(case["names"]) | {ANCHOR}),
         "required_groups_exact": groups == expected_groups,
         "shopping_list_exact": actual_missing == expected_missing,
-        "match_pct_exact": actual["Match%"] == expected_coverage,
+        "match_pct_exact": actual_coverage == expected_coverage,
     }
     if typo:
         checks.update(
@@ -92,7 +94,7 @@ def evaluate_case(case, parser, demo):
         "expected": {"required_groups": expected_groups, "missing": expected_missing,
                      "match_pct": expected_coverage},
         "actual": {"names": names, "required_groups": groups, "missing": actual_missing,
-                   "match_pct": float(actual["Match%"]), "suggestions": before["suggestions"],
+                   "match_pct": actual_coverage, "suggestions": before["suggestions"],
                    "target_rank": rank, "resolved_before": before["resolved_query"],
                    "resolved_after": result.attrs["resolved_query"]},
         "checks": checks,
