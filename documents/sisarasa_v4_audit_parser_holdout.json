@@ -1,0 +1,33 @@
+{
+  "version": "sisarasa_v4_parser_holdout_1",
+  "status": "exploratory_prelabelled_holdout_no_human_review",
+  "baseline_commit": "98ecfd7",
+  "scope": "Check whether the parser batch transfers to new cases. Labels were assigned from raw text before evaluation and were not validated by human annotators. Labels cover ingredient names, optional status and alternative groups. Quantities are outside this evaluation.",
+  "sampling": "Fifteen corpus lines shortlisted with seed 2841 and five synthetic spelling inputs. Source coordinates use one-based data row and ingredient line in indonesian_recipes.parquet. This is a small purposive check of four categories.",
+  "references": [
+    "https://aclanthology.org/2024.lrec-main.406/",
+    "https://aclanthology.org/2023.acl-industry.66/"
+  ],
+  "cases": [
+    {"id":"HO01","kind":"optional","source":[23420,6],"line":"1 ruas jahe, opsional","names":["jahe"],"required":[],"stock":[]},
+    {"id":"HO02","kind":"optional","source":[64106,6],"line":"2 bh belimbing wuluh (potong dua) (optional)","names":["belimbing wuluh"],"required":[],"stock":[]},
+    {"id":"HO03","kind":"optional","source":[37174,6],"line":"2 lembar Daun Salam (optional)","names":["daun salam"],"required":[],"stock":[]},
+    {"id":"HO04","kind":"optional","source":[24324,9],"line":"Secukupnya pewarna kuning [optional]","names":["pewarna kuning"],"required":[],"stock":[]},
+    {"id":"HO05","kind":"optional","source":[65222,5],"line":"Secukupnya minyak wijen [opsional]","names":["minyak wijen"],"required":[],"stock":[]},
+    {"id":"HA01","kind":"alternative","source":[21570,4],"line":"7 lombok atau sesuai selera","names":["cabai"],"required":[["cabai"]],"stock":[]},
+    {"id":"HA02","kind":"alternative","source":[2274,1],"line":"3 butir telur ayam (atau secukupnya)","names":["telur"],"required":[["telur"]],"stock":["telur"]},
+    {"id":"HA03","kind":"alternative","source":[31238,16],"line":"1/4 pala atau 1 sdt pala bubuk","names":["pala","pala bubuk"],"required":[["pala","pala bubuk"]],"stock":["pala"]},
+    {"id":"HA04","kind":"alternative","source":[30344,9],"line":"150 ml air atau kaldu","names":["air","kaldu"],"required":[["air","kaldu"]],"stock":["air"]},
+    {"id":"HA05","kind":"alternative","source":[7187,2],"line":"500 gr baby potato (atau sesuai selera)","names":["baby potato"],"required":[["baby potato"]],"stock":[]},
+    {"id":"HV01","kind":"valid","source":[35946,22],"line":"20 g tepung sagu","names":["tepung sagu"],"required":[["tepung sagu"]],"stock":["tepung sagu"]},
+    {"id":"HV02","kind":"valid","source":[62305,15],"line":"3 sdm wortel parut","names":["wortel"],"required":[["wortel"]],"stock":["wortel"]},
+    {"id":"HV03","kind":"valid","source":[62692,5],"line":"1 batang seledri iris halus","names":["seledri"],"required":[["seledri"]],"stock":["seledri"]},
+    {"id":"HV04","kind":"valid","source":[26489,3],"line":"1 sdm red onion oil","names":["red onion oil"],"required":[["red onion oil"]],"stock":["red onion oil"]},
+    {"id":"HV05","kind":"valid","source":[11029,14],"line":"15 buah cabe merah keriting iris serong","names":["cabai merah keriting"],"required":[["cabai merah keriting"]],"stock":["cabai merah keriting"]},
+    {"id":"HT01","kind":"typo","source":"constructed","line":"daun salam","names":["daun salam"],"required":[["daun salam"]],"stock":["daun salam"],"typo":"daunsalam","error":"missing_space"},
+    {"id":"HT02","kind":"typo","source":"constructed","line":"tepung terigu","names":["tepung terigu"],"required":[["tepung terigu"]],"stock":["tepung terigu"],"typo":"tepungterigu","error":"missing_space"},
+    {"id":"HT03","kind":"typo","source":"constructed","line":"kecap asin","names":["kecap asin"],"required":[["kecap asin"]],"stock":["kecap asin"],"typo":"kecaap asin","error":"insertion"},
+    {"id":"HT04","kind":"typo","source":"constructed","line":"margarin","names":["margarin"],"required":[["margarin"]],"stock":["margarin"],"typo":"margrin","error":"omission"},
+    {"id":"HT05","kind":"typo","source":"constructed","line":"labu siam","names":["labu siam"],"required":[["labu siam"]],"stock":["labu siam"],"typo":"lbau siam","error":"transposition"}
+  ]
+}

@@ -1,5 +1,6 @@
 """Compare two committed notebook parsers on the frozen annotated audit cases."""
 
+import argparse
 import ast
 import hashlib
 import io
@@ -15,6 +16,7 @@ from run_parser_typo_pilot import NOTEBOOK, ROOT, git, load_parser, write_json
 
 
 FIXTURE = "documents/sisarasa_v4_audit_parser.json"
+HOLDOUT = "documents/sisarasa_v4_audit_parser_holdout.json"
 RUNNER = "scripts/run_parser_manual_audit.py"
 ANCHOR = "pisang"
 DEFINITIONS = {
@@ -122,16 +124,20 @@ def evaluate(commit, cases):
 
 
 def main():
-    git("diff", "--quiet", "HEAD", "--", NOTEBOOK, FIXTURE, RUNNER)
+    cli = argparse.ArgumentParser(description=__doc__)
+    cli.add_argument("--holdout", action="store_true", help="Use the new prelabelled inputs.")
+    fixture_path = HOLDOUT if cli.parse_args().holdout else FIXTURE
+    git("diff", "--quiet", "HEAD", "--", NOTEBOOK, fixture_path, RUNNER)
     commit = git("rev-parse", "HEAD").decode("ascii").strip()
-    fixture_bytes = git("show", f"{commit}:{FIXTURE}")
+    fixture_bytes = git("show", f"{commit}:{fixture_path}")
     fixture = json.loads(fixture_bytes)
     cases = fixture["cases"]
     assert len({case["id"] for case in cases}) == len(cases)
     assert Counter(case["kind"] for case in cases) == dict.fromkeys(
         ("optional", "alternative", "valid", "typo"), 5,
     )
-    old_meta, old_cases, old_summary = evaluate(fixture["baseline_commit"], cases)
+    baseline = git("rev-parse", fixture["baseline_commit"]).decode("ascii").strip()
+    old_meta, old_cases, old_summary = evaluate(baseline, cases)
     new_meta, new_cases, new_summary = evaluate(commit, cases)
     now = datetime.now(timezone.utc)
     run_id = f"parser-manual-audit-{now:%Y%m%dT%H%M%S%fZ}-{commit[:8]}"
@@ -139,7 +145,7 @@ def main():
     destination.mkdir(exist_ok=False)
     write_json(destination / "metadata.json", {
         "run_id": run_id, "created_utc": now.isoformat(), "input_commit": commit,
-        "fixture": FIXTURE, "fixture_sha256": hashlib.sha256(fixture_bytes).hexdigest(),
+        "fixture": fixture_path, "fixture_sha256": hashlib.sha256(fixture_bytes).hexdigest(),
         "status": fixture["status"], "scope": fixture["scope"],
         "baseline": old_meta, "current": new_meta,
     })
