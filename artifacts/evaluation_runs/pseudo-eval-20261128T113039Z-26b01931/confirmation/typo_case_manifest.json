@@ -1,0 +1,242 @@
+[
+  {
+    "case_id": "CT01",
+    "expected_ingredient": "saus sambal",
+    "kind": "deletion",
+    "query_text": "sas sambal"
+  },
+  {
+    "case_id": "CT02",
+    "expected_ingredient": "cumi",
+    "kind": "deletion",
+    "query_text": "cum"
+  },
+  {
+    "case_id": "CT03",
+    "expected_ingredient": "bihun",
+    "kind": "deletion",
+    "query_text": "bihu"
+  },
+  {
+    "case_id": "CT04",
+    "expected_ingredient": "cabai",
+    "kind": "deletion",
+    "query_text": "caba"
+  },
+  {
+    "case_id": "CT05",
+    "expected_ingredient": "tomat",
+    "kind": "deletion",
+    "query_text": "toat"
+  },
+  {
+    "case_id": "CT06",
+    "expected_ingredient": "putih telur",
+    "kind": "deletion",
+    "query_text": "puih telur"
+  },
+  {
+    "case_id": "CT07",
+    "expected_ingredient": "kecap inggris",
+    "kind": "deletion",
+    "query_text": "kecap inggri"
+  },
+  {
+    "case_id": "CT08",
+    "expected_ingredient": "bayam",
+    "kind": "deletion",
+    "query_text": "baam"
+  },
+  {
+    "case_id": "CT09",
+    "expected_ingredient": "mentega",
+    "kind": "deletion",
+    "query_text": "mntega"
+  },
+  {
+    "case_id": "CT10",
+    "expected_ingredient": "tepung roti",
+    "kind": "deletion",
+    "query_text": "tepun roti"
+  },
+  {
+    "case_id": "CT11",
+    "expected_ingredient": "saus sambal",
+    "kind": "substitution",
+    "query_text": "saus sjmbal"
+  },
+  {
+    "case_id": "CT12",
+    "expected_ingredient": "kuning telur",
+    "kind": "substitution",
+    "query_text": "kuning tilur"
+  },
+  {
+    "case_id": "CT13",
+    "expected_ingredient": "tempe",
+    "kind": "substitution",
+    "query_text": "tkmpe"
+  },
+  {
+    "case_id": "CT14",
+    "expected_ingredient": "kangkung",
+    "kind": "substitution",
+    "query_text": "kangkudg"
+  },
+  {
+    "case_id": "CT15",
+    "expected_ingredient": "kembang kol",
+    "kind": "substitution",
+    "query_text": "kemzang kol"
+  },
+  {
+    "case_id": "CT16",
+    "expected_ingredient": "jintan",
+    "kind": "substitution",
+    "query_text": "jintak"
+  },
+  {
+    "case_id": "CT17",
+    "expected_ingredient": "daging sapi",
+    "kind": "substitution",
+    "query_text": "daging sayi"
+  },
+  {
+    "case_id": "CT18",
+    "expected_ingredient": "gula kelapa",
+    "kind": "substitution",
+    "query_text": "gula kelapj"
+  },
+  {
+    "case_id": "CT19",
+    "expected_ingredient": "bawang putih",
+    "kind": "substitution",
+    "query_text": "bawang petih"
+  },
+  {
+    "case_id": "CT20",
+    "expected_ingredient": "saus",
+    "kind": "substitution",
+    "query_text": "sauo"
+  },
+  {
+    "case_id": "CT21",
+    "expected_ingredient": "cabai hijau",
+    "kind": "transposition",
+    "query_text": "cabai hiaju"
+  },
+  {
+    "case_id": "CT22",
+    "expected_ingredient": "kangkung",
+    "kind": "transposition",
+    "query_text": "kangkugn"
+  },
+  {
+    "case_id": "CT23",
+    "expected_ingredient": "bawang bombai",
+    "kind": "transposition",
+    "query_text": "bawang bobmai"
+  },
+  {
+    "case_id": "CT24",
+    "expected_ingredient": "minyak zaitun",
+    "kind": "transposition",
+    "query_text": "minyak ziatun"
+  },
+  {
+    "case_id": "CT25",
+    "expected_ingredient": "kecap inggris",
+    "kind": "transposition",
+    "query_text": "kecap igngris"
+  },
+  {
+    "case_id": "CT26",
+    "expected_ingredient": "tepung bumbu",
+    "kind": "transposition",
+    "query_text": "teupng bumbu"
+  },
+  {
+    "case_id": "CT27",
+    "expected_ingredient": "cabai rawit",
+    "kind": "transposition",
+    "query_text": "cabia rawit"
+  },
+  {
+    "case_id": "CT28",
+    "expected_ingredient": "saus",
+    "kind": "transposition",
+    "query_text": "suas"
+  },
+  {
+    "case_id": "CT29",
+    "expected_ingredient": "tomat",
+    "kind": "transposition",
+    "query_text": "toamt"
+  },
+  {
+    "case_id": "CT30",
+    "expected_ingredient": "udang",
+    "kind": "transposition",
+    "query_text": "udnag"
+  },
+  {
+    "case_id": "CT31",
+    "expected_ingredient": "bawang bombai",
+    "kind": "valid",
+    "query_text": "bawang bombai"
+  },
+  {
+    "case_id": "CT32",
+    "expected_ingredient": "bawang putih",
+    "kind": "valid",
+    "query_text": "bawang putih"
+  },
+  {
+    "case_id": "CT33",
+    "expected_ingredient": "bayam",
+    "kind": "valid",
+    "query_text": "bayam"
+  },
+  {
+    "case_id": "CT34",
+    "expected_ingredient": "cabai hijau",
+    "kind": "valid",
+    "query_text": "cabai hijau"
+  },
+  {
+    "case_id": "CT35",
+    "expected_ingredient": "cabai rawit",
+    "kind": "valid",
+    "query_text": "cabai rawit"
+  },
+  {
+    "case_id": "CT36",
+    "expected_ingredient": "cumi",
+    "kind": "valid",
+    "query_text": "cumi"
+  },
+  {
+    "case_id": "CT37",
+    "expected_ingredient": "kangkung",
+    "kind": "valid",
+    "query_text": "kangkung"
+  },
+  {
+    "case_id": "CT38",
+    "expected_ingredient": "kuning telur",
+    "kind": "valid",
+    "query_text": "kuning telur"
+  },
+  {
+    "case_id": "CT39",
+    "expected_ingredient": "putih telur",
+    "kind": "valid",
+    "query_text": "putih telur"
+  },
+  {
+    "case_id": "CT40",
+    "expected_ingredient": "udang",
+    "kind": "valid",
+    "query_text": "udang"
+  }
+]
