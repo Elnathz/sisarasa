@@ -1,0 +1,21 @@
+{
+  "run_id": "parser-manual-audit-20261128T112457721480Z-a2dd02de",
+  "created_utc": "2026-11-28T11:24:57.721480+00:00",
+  "input_commit": "a2dd02de990c0617b0b2a054cbf811aa9a842f26",
+  "fixture": "documents/sisarasa_v4_audit_parser.json",
+  "fixture_sha256": "1167e31e1de26de082d8b9e2e1ab1aa11289705c389cb4856d9d2d5b3aeba7e7",
+  "status": "exploratory_single_assistant_annotation",
+  "scope": "Compare name extraction, required groups, shopping lists, coverage, and spelling on frozen Indonesian cases. An assistant assigned labels from the input text before reading predictions. No human annotator verified the labels.",
+  "baseline": {
+    "input_commit": "fd540fe7108caac40013397ae83dce7f44dfebe4",
+    "parser_source_sha256": "f2200b2ea16e46b4801904f6b8853b3249e183370e1a514fe71b3fd5d476293a",
+    "normalization_version": "sisarasa_v4_normalization_5",
+    "query_processing_version": "sisarasa_v4_suggestions_3"
+  },
+  "current": {
+    "input_commit": "a2dd02de990c0617b0b2a054cbf811aa9a842f26",
+    "parser_source_sha256": "04dc7bc2cb1c7a01f22f5ff6408fb39eed8cf84bcc3ab472f16cd43a9517062c",
+    "normalization_version": "sisarasa_v4_normalization_8",
+    "query_processing_version": "sisarasa_v4_suggestions_6"
+  }
+}
