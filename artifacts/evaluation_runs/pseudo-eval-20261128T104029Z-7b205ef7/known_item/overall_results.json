@@ -1,0 +1,82 @@
+{
+  "BM25": {
+    "dev": {
+      "Hit@10": 0.1351,
+      "Hit@5": 0.0541,
+      "Latency (ms)": 4.3045,
+      "MRR@10": 0.048,
+      "query_count": 37,
+      "zero_idcg_queries": null,
+      "zero_relevant_queries": 0
+    },
+    "test": {
+      "Hit@10": 0.1818,
+      "Hit@5": 0.0909,
+      "Latency (ms)": 4.3716,
+      "MRR@10": 0.0584,
+      "query_count": 11,
+      "zero_idcg_queries": null,
+      "zero_relevant_queries": 0
+    }
+  },
+  "Set-Overlap": {
+    "dev": {
+      "Hit@10": 0.0811,
+      "Hit@5": 0.0,
+      "Latency (ms)": 4.8815,
+      "MRR@10": 0.0087,
+      "query_count": 37,
+      "zero_idcg_queries": null,
+      "zero_relevant_queries": 0
+    },
+    "test": {
+      "Hit@10": 0.0909,
+      "Hit@5": 0.0909,
+      "Latency (ms)": 4.8289,
+      "MRR@10": 0.0455,
+      "query_count": 11,
+      "zero_idcg_queries": null,
+      "zero_relevant_queries": 0
+    }
+  },
+  "SisaRasa Hybrid": {
+    "dev": {
+      "Hit@10": 0.0541,
+      "Hit@5": 0.027,
+      "Latency (ms)": 33.2393,
+      "MRR@10": 0.0081,
+      "query_count": 37,
+      "zero_idcg_queries": null,
+      "zero_relevant_queries": 0
+    },
+    "test": {
+      "Hit@10": 0.0909,
+      "Hit@5": 0.0909,
+      "Latency (ms)": 37.6788,
+      "MRR@10": 0.0455,
+      "query_count": 11,
+      "zero_idcg_queries": null,
+      "zero_relevant_queries": 0
+    }
+  },
+  "TF-IDF Cosine": {
+    "dev": {
+      "Hit@10": 0.0,
+      "Hit@5": 0.0,
+      "Latency (ms)": 21.4323,
+      "MRR@10": 0.0,
+      "query_count": 37,
+      "zero_idcg_queries": null,
+      "zero_relevant_queries": 0
+    },
+    "test": {
+      "Hit@10": 0.0909,
+      "Hit@5": 0.0909,
+      "Latency (ms)": 20.5062,
+      "MRR@10": 0.0227,
+      "query_count": 11,
+      "zero_idcg_queries": null,
+      "zero_relevant_queries": 0
+    }
+  }
+}
