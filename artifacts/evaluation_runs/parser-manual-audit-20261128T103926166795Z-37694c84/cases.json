@@ -1,0 +1,2382 @@
+{
+  "baseline": [
+    {
+      "id": "O01",
+      "kind": "optional",
+      "source": [
+        2078,
+        11
+      ],
+      "line": "4 buah cabe galak [opsional bagi yang suka agak pedas]",
+      "names": [
+        "cabai galak"
+      ],
+      "required": [],
+      "stock": [],
+      "expected": {
+        "required_groups": [
+          [
+            "pisang"
+          ]
+        ],
+        "missing": [],
+        "match_pct": 100.0
+      },
+      "actual": {
+        "names": [
+          "cabai galak",
+          "pisang"
+        ],
+        "required_groups": [
+          [
+            "pisang"
+          ]
+        ],
+        "missing": [],
+        "match_pct": 100.0,
+        "suggestions": [],
+        "target_rank": null,
+        "resolved_before": "pisang",
+        "resolved_after": "pisang"
+      },
+      "checks": {
+        "names_exact": true,
+        "required_groups_exact": true,
+        "shopping_list_exact": true,
+        "match_pct_exact": true
+      }
+    },
+    {
+      "id": "O02",
+      "kind": "optional",
+      "source": [
+        15476,
+        12
+      ],
+      "line": "Secukupnya irisan bawang bombai [opsional]",
+      "names": [
+        "bawang bombai"
+      ],
+      "required": [],
+      "stock": [],
+      "expected": {
+        "required_groups": [
+          [
+            "pisang"
+          ]
+        ],
+        "missing": [],
+        "match_pct": 100.0
+      },
+      "actual": {
+        "names": [
+          "bawang bombay",
+          "pisang"
+        ],
+        "required_groups": [
+          [
+            "pisang"
+          ]
+        ],
+        "missing": [],
+        "match_pct": 100.0,
+        "suggestions": [],
+        "target_rank": null,
+        "resolved_before": "pisang",
+        "resolved_after": "pisang"
+      },
+      "checks": {
+        "names_exact": false,
+        "required_groups_exact": true,
+        "shopping_list_exact": true,
+        "match_pct_exact": true
+      }
+    },
+    {
+      "id": "O03",
+      "kind": "optional",
+      "source": [
+        15483,
+        16
+      ],
+      "line": "1 ruas Lengkuas (#optional)",
+      "names": [
+        "lengkuas"
+      ],
+      "required": [],
+      "stock": [],
+      "expected": {
+        "required_groups": [
+          [
+            "pisang"
+          ]
+        ],
+        "missing": [],
+        "match_pct": 100.0
+      },
+      "actual": {
+        "names": [
+          "lengkuas",
+          "pisang"
+        ],
+        "required_groups": [
+          [
+            "lengkuas"
+          ],
+          [
+            "pisang"
+          ]
+        ],
+        "missing": [
+          "lengkuas"
+        ],
+        "match_pct": 50.0,
+        "suggestions": [],
+        "target_rank": null,
+        "resolved_before": "pisang",
+        "resolved_after": "pisang"
+      },
+      "checks": {
+        "names_exact": true,
+        "required_groups_exact": false,
+        "shopping_list_exact": false,
+        "match_pct_exact": false
+      }
+    },
+    {
+      "id": "O04",
+      "kind": "optional",
+      "source": [
+        859,
+        12
+      ],
+      "line": "1 buah cabe (optional kalau suka pedes bisa ditambah)",
+      "names": [
+        "cabai"
+      ],
+      "required": [],
+      "stock": [],
+      "expected": {
+        "required_groups": [
+          [
+            "pisang"
+          ]
+        ],
+        "missing": [],
+        "match_pct": 100.0
+      },
+      "actual": {
+        "names": [
+          "cabai",
+          "pisang"
+        ],
+        "required_groups": [
+          [
+            "pisang"
+          ]
+        ],
+        "missing": [],
+        "match_pct": 100.0,
+        "suggestions": [],
+        "target_rank": null,
+        "resolved_before": "pisang",
+        "resolved_after": "pisang"
+      },
+      "checks": {
+        "names_exact": true,
+        "required_groups_exact": true,
+        "shopping_list_exact": true,
+        "match_pct_exact": true
+      }
+    },
+    {
+      "id": "O05",
+      "kind": "optional",
+      "source": "constructed",
+      "line": "kacang tanah [boleh skip kalau kurang suka aroma dan rasa kacang] dan tempe",
+      "names": [
+        "kacang tanah",
+        "tempe"
+      ],
+      "required": [
+        [
+          "tempe"
+        ]
+      ],
+      "stock": [
+        "tempe"
+      ],
+      "expected": {
+        "required_groups": [
+          [
+            "pisang"
+          ],
+          [
+            "tempe"
+          ]
+        ],
+        "missing": [],
+        "match_pct": 100.0
+      },
+      "actual": {
+        "names": [
+          "kacang tanah",
+          "pisang",
+          "rasa kacang",
+          "tempe"
+        ],
+        "required_groups": [
+          [
+            "pisang"
+          ],
+          [
+            "rasa kacang"
+          ],
+          [
+            "tempe"
+          ]
+        ],
+        "missing": [
+          "rasa kacang"
+        ],
+        "match_pct": 66.7,
+        "suggestions": [],
+        "target_rank": null,
+        "resolved_before": "pisang, tempe",
+        "resolved_after": "pisang, tempe"
+      },
+      "checks": {
+        "names_exact": false,
+        "required_groups_exact": false,
+        "shopping_list_exact": false,
+        "match_pct_exact": false
+      }
+    },
+    {
+      "id": "A01",
+      "kind": "alternative",
+      "source": [
+        14984,
+        5
+      ],
+      "line": "4 buah cabai keriting atau sesuaikan selera",
+      "names": [
+        "cabai keriting"
+      ],
+      "required": [
+        [
+          "cabai keriting"
+        ]
+      ],
+      "stock": [],
+      "expected": {
+        "required_groups": [
+          [
+            "cabai keriting"
+          ],
+          [
+            "pisang"
+          ]
+        ],
+        "missing": [
+          "cabai keriting"
+        ],
+        "match_pct": 50.0
+      },
+      "actual": {
+        "names": [
+          "cabai keriting",
+          "pisang",
+          "sesuaikan"
+        ],
+        "required_groups": [
+          [
+            "cabai keriting",
+            "sesuaikan"
+          ],
+          [
+            "pisang"
+          ]
+        ],
+        "missing": [
+          "cabai keriting atau sesuaikan"
+        ],
+        "match_pct": 50.0,
+        "suggestions": [],
+        "target_rank": null,
+        "resolved_before": "pisang",
+        "resolved_after": "pisang"
+      },
+      "checks": {
+        "names_exact": false,
+        "required_groups_exact": false,
+        "shopping_list_exact": false,
+        "match_pct_exact": true
+      }
+    },
+    {
+      "id": "A02",
+      "kind": "alternative",
+      "source": [
+        62520,
+        4
+      ],
+      "line": "1 blok bumbu kari (15 gr) atau bumbu instan kari bubuk (sesuai selera)",
+      "names": [
+        "bumbu kari",
+        "bumbu instan kari bubuk"
+      ],
+      "required": [
+        [
+          "bumbu kari",
+          "bumbu instan kari bubuk"
+        ]
+      ],
+      "stock": [
+        "bumbu kari"
+      ],
+      "expected": {
+        "required_groups": [
+          [
+            "bumbu instan kari bubuk",
+            "bumbu kari"
+          ],
+          [
+            "pisang"
+          ]
+        ],
+        "missing": [],
+        "match_pct": 100.0
+      },
+      "actual": {
+        "names": [
+          "blok bumbu kari",
+          "bumbu instan kari bubuk",
+          "pisang"
+        ],
+        "required_groups": [
+          [
+            "blok bumbu kari",
+            "bumbu instan kari bubuk"
+          ],
+          [
+            "pisang"
+          ]
+        ],
+        "missing": [
+          "blok bumbu kari atau bumbu instan kari bubuk"
+        ],
+        "match_pct": 50.0,
+        "suggestions": [],
+        "target_rank": null,
+        "resolved_before": "pisang, bumbu kari",
+        "resolved_after": "pisang, bumbu kari"
+      },
+      "checks": {
+        "names_exact": false,
+        "required_groups_exact": false,
+        "shopping_list_exact": false,
+        "match_pct_exact": false
+      }
+    },
+    {
+      "id": "A03",
+      "kind": "alternative",
+      "source": [
+        62203,
+        19
+      ],
+      "line": "Secukupnya irisan sawi hijau atau bisa pakai pokcoy",
+      "names": [
+        "sawi hijau",
+        "pakcoy"
+      ],
+      "required": [
+        [
+          "sawi hijau",
+          "pakcoy"
+        ]
+      ],
+      "stock": [
+        "pakcoy"
+      ],
+      "expected": {
+        "required_groups": [
+          [
+            "pakcoy",
+            "sawi hijau"
+          ],
+          [
+            "pisang"
+          ]
+        ],
+        "missing": [],
+        "match_pct": 100.0
+      },
+      "actual": {
+        "names": [
+          "bisa pakai pakcoy",
+          "pisang",
+          "sawi hijau"
+        ],
+        "required_groups": [
+          [
+            "bisa pakai pakcoy",
+            "sawi hijau"
+          ],
+          [
+            "pisang"
+          ]
+        ],
+        "missing": [
+          "bisa pakai pakcoy atau sawi hijau"
+        ],
+        "match_pct": 50.0,
+        "suggestions": [],
+        "target_rank": null,
+        "resolved_before": "pisang, pakcoy",
+        "resolved_after": "pisang, pakcoy"
+      },
+      "checks": {
+        "names_exact": false,
+        "required_groups_exact": false,
+        "shopping_list_exact": false,
+        "match_pct_exact": false
+      }
+    },
+    {
+      "id": "A04",
+      "kind": "alternative",
+      "source": [
+        7867,
+        6
+      ],
+      "line": "1 sdm butter atau mentega",
+      "names": [
+        "mentega"
+      ],
+      "required": [
+        [
+          "mentega"
+        ]
+      ],
+      "stock": [],
+      "expected": {
+        "required_groups": [
+          [
+            "mentega"
+          ],
+          [
+            "pisang"
+          ]
+        ],
+        "missing": [
+          "mentega"
+        ],
+        "match_pct": 50.0
+      },
+      "actual": {
+        "names": [
+          "butter",
+          "mentega",
+          "pisang"
+        ],
+        "required_groups": [
+          [
+            "butter",
+            "mentega"
+          ],
+          [
+            "pisang"
+          ]
+        ],
+        "missing": [
+          "butter atau mentega"
+        ],
+        "match_pct": 50.0,
+        "suggestions": [],
+        "target_rank": null,
+        "resolved_before": "pisang",
+        "resolved_after": "pisang"
+      },
+      "checks": {
+        "names_exact": false,
+        "required_groups_exact": false,
+        "shopping_list_exact": false,
+        "match_pct_exact": true
+      }
+    },
+    {
+      "id": "A05",
+      "kind": "alternative",
+      "source": [
+        46465,
+        16
+      ],
+      "line": "2 cm kunyit atau 1 sendok makan kunyit bubuk",
+      "names": [
+        "kunyit",
+        "kunyit bubuk"
+      ],
+      "required": [
+        [
+          "kunyit",
+          "kunyit bubuk"
+        ]
+      ],
+      "stock": [
+        "kunyit bubuk"
+      ],
+      "expected": {
+        "required_groups": [
+          [
+            "kunyit",
+            "kunyit bubuk"
+          ],
+          [
+            "pisang"
+          ]
+        ],
+        "missing": [],
+        "match_pct": 100.0
+      },
+      "actual": {
+        "names": [
+          "kunyit",
+          "kunyit bubuk",
+          "pisang"
+        ],
+        "required_groups": [
+          [
+            "kunyit",
+            "kunyit bubuk"
+          ],
+          [
+            "pisang"
+          ]
+        ],
+        "missing": [],
+        "match_pct": 100.0,
+        "suggestions": [],
+        "target_rank": null,
+        "resolved_before": "pisang, kunyit bubuk",
+        "resolved_after": "pisang, kunyit bubuk"
+      },
+      "checks": {
+        "names_exact": true,
+        "required_groups_exact": true,
+        "shopping_list_exact": true,
+        "match_pct_exact": true
+      }
+    },
+    {
+      "id": "V01",
+      "kind": "valid",
+      "source": [
+        57202,
+        1
+      ],
+      "line": "500 g Tepung tapioka",
+      "names": [
+        "tepung tapioka"
+      ],
+      "required": [
+        [
+          "tepung tapioka"
+        ]
+      ],
+      "stock": [
+        "tepung tapioka"
+      ],
+      "expected": {
+        "required_groups": [
+          [
+            "pisang"
+          ],
+          [
+            "tepung tapioka"
+          ]
+        ],
+        "missing": [],
+        "match_pct": 100.0
+      },
+      "actual": {
+        "names": [
+          "pisang",
+          "tepung tapioka"
+        ],
+        "required_groups": [
+          [
+            "pisang"
+          ],
+          [
+            "tepung tapioka"
+          ]
+        ],
+        "missing": [],
+        "match_pct": 100.0,
+        "suggestions": [],
+        "target_rank": null,
+        "resolved_before": "pisang, tepung tapioka",
+        "resolved_after": "pisang, tepung tapioka"
+      },
+      "checks": {
+        "names_exact": true,
+        "required_groups_exact": true,
+        "shopping_list_exact": true,
+        "match_pct_exact": true,
+        "no_spurious_suggestion": true
+      }
+    },
+    {
+      "id": "V02",
+      "kind": "valid",
+      "source": [
+        63105,
+        3
+      ],
+      "line": "1 sdm saos bulgogi",
+      "names": [
+        "saus bulgogi"
+      ],
+      "required": [
+        [
+          "saus bulgogi"
+        ]
+      ],
+      "stock": [
+        "saus bulgogi"
+      ],
+      "expected": {
+        "required_groups": [
+          [
+            "pisang"
+          ],
+          [
+            "saus bulgogi"
+          ]
+        ],
+        "missing": [],
+        "match_pct": 100.0
+      },
+      "actual": {
+        "names": [
+          "pisang",
+          "saos bulgogi"
+        ],
+        "required_groups": [
+          [
+            "pisang"
+          ],
+          [
+            "saos bulgogi"
+          ]
+        ],
+        "missing": [
+          "saos bulgogi"
+        ],
+        "match_pct": 50.0,
+        "suggestions": [],
+        "target_rank": null,
+        "resolved_before": "pisang, saus bulgogi",
+        "resolved_after": "pisang, saus bulgogi"
+      },
+      "checks": {
+        "names_exact": false,
+        "required_groups_exact": false,
+        "shopping_list_exact": false,
+        "match_pct_exact": false,
+        "no_spurious_suggestion": true
+      }
+    },
+    {
+      "id": "V03",
+      "kind": "valid",
+      "source": [
+        41878,
+        1
+      ],
+      "line": "500 g daging sapi has dalam",
+      "names": [
+        "daging sapi has dalam"
+      ],
+      "required": [
+        [
+          "daging sapi has dalam"
+        ]
+      ],
+      "stock": [
+        "daging sapi has dalam"
+      ],
+      "expected": {
+        "required_groups": [
+          [
+            "daging sapi has dalam"
+          ],
+          [
+            "pisang"
+          ]
+        ],
+        "missing": [],
+        "match_pct": 100.0
+      },
+      "actual": {
+        "names": [
+          "daging sapi daging sapi",
+          "pisang"
+        ],
+        "required_groups": [
+          [
+            "daging sapi daging sapi"
+          ],
+          [
+            "pisang"
+          ]
+        ],
+        "missing": [],
+        "match_pct": 100.0,
+        "suggestions": [],
+        "target_rank": null,
+        "resolved_before": "pisang, daging sapi has dalam",
+        "resolved_after": "pisang, daging sapi has dalam"
+      },
+      "checks": {
+        "names_exact": false,
+        "required_groups_exact": false,
+        "shopping_list_exact": true,
+        "match_pct_exact": true,
+        "no_spurious_suggestion": true
+      }
+    },
+    {
+      "id": "V04",
+      "kind": "valid",
+      "source": [
+        39024,
+        13
+      ],
+      "line": "1 sdt kas kas",
+      "names": [
+        "kas kas"
+      ],
+      "required": [
+        [
+          "kas kas"
+        ]
+      ],
+      "stock": [
+        "kas kas"
+      ],
+      "expected": {
+        "required_groups": [
+          [
+            "kas kas"
+          ],
+          [
+            "pisang"
+          ]
+        ],
+        "missing": [],
+        "match_pct": 100.0
+      },
+      "actual": {
+        "names": [
+          "kas",
+          "pisang"
+        ],
+        "required_groups": [
+          [
+            "kas"
+          ],
+          [
+            "pisang"
+          ]
+        ],
+        "missing": [],
+        "match_pct": 100.0,
+        "suggestions": [],
+        "target_rank": null,
+        "resolved_before": "pisang, kas kas",
+        "resolved_after": "pisang, kas kas"
+      },
+      "checks": {
+        "names_exact": false,
+        "required_groups_exact": false,
+        "shopping_list_exact": true,
+        "match_pct_exact": true,
+        "no_spurious_suggestion": true
+      }
+    },
+    {
+      "id": "V05",
+      "kind": "valid",
+      "source": [
+        65173,
+        5
+      ],
+      "line": "1 buah lemon",
+      "names": [
+        "lemon"
+      ],
+      "required": [
+        [
+          "lemon"
+        ]
+      ],
+      "stock": [
+        "lemon"
+      ],
+      "expected": {
+        "required_groups": [
+          [
+            "lemon"
+          ],
+          [
+            "pisang"
+          ]
+        ],
+        "missing": [],
+        "match_pct": 100.0
+      },
+      "actual": {
+        "names": [
+          "lemon",
+          "pisang"
+        ],
+        "required_groups": [
+          [
+            "lemon"
+          ],
+          [
+            "pisang"
+          ]
+        ],
+        "missing": [],
+        "match_pct": 100.0,
+        "suggestions": [],
+        "target_rank": null,
+        "resolved_before": "pisang, lemon",
+        "resolved_after": "pisang, lemon"
+      },
+      "checks": {
+        "names_exact": true,
+        "required_groups_exact": true,
+        "shopping_list_exact": true,
+        "match_pct_exact": true,
+        "no_spurious_suggestion": true
+      }
+    },
+    {
+      "id": "T01",
+      "kind": "typo",
+      "source": "constructed",
+      "line": "cabai rawit",
+      "names": [
+        "cabai rawit"
+      ],
+      "required": [
+        [
+          "cabai rawit"
+        ]
+      ],
+      "stock": [
+        "cabai rawit"
+      ],
+      "typo": "cabai rawwit",
+      "error": "insertion",
+      "expected": {
+        "required_groups": [
+          [
+            "cabai rawit"
+          ],
+          [
+            "pisang"
+          ]
+        ],
+        "missing": [],
+        "match_pct": 100.0
+      },
+      "actual": {
+        "names": [
+          "cabai rawit",
+          "pisang"
+        ],
+        "required_groups": [
+          [
+            "cabai rawit"
+          ],
+          [
+            "pisang"
+          ]
+        ],
+        "missing": [],
+        "match_pct": 100.0,
+        "suggestions": [
+          {
+            "original": "cabai rawwit",
+            "candidates": [
+              "cabai rawit"
+            ]
+          }
+        ],
+        "target_rank": 1,
+        "resolved_before": "pisang, cabai rawwit",
+        "resolved_after": "pisang, cabai rawit"
+      },
+      "checks": {
+        "names_exact": true,
+        "required_groups_exact": true,
+        "shopping_list_exact": true,
+        "match_pct_exact": true,
+        "target_in_top3": true,
+        "query_unchanged_before_selection": true
+      }
+    },
+    {
+      "id": "T02",
+      "kind": "typo",
+      "source": "constructed",
+      "line": "minyak wijen",
+      "names": [
+        "minyak wijen"
+      ],
+      "required": [
+        [
+          "minyak wijen"
+        ]
+      ],
+      "stock": [
+        "minyak wijen"
+      ],
+      "typo": "minyakwijen",
+      "error": "missing_space",
+      "expected": {
+        "required_groups": [
+          [
+            "minyak wijen"
+          ],
+          [
+            "pisang"
+          ]
+        ],
+        "missing": [],
+        "match_pct": 100.0
+      },
+      "actual": {
+        "names": [
+          "minyak wijen",
+          "pisang"
+        ],
+        "required_groups": [
+          [
+            "minyak wijen"
+          ],
+          [
+            "pisang"
+          ]
+        ],
+        "missing": [
+          "minyak wijen"
+        ],
+        "match_pct": 50.0,
+        "suggestions": [],
+        "target_rank": null,
+        "resolved_before": "pisang, minyakwijen",
+        "resolved_after": "pisang, minyakwijen"
+      },
+      "checks": {
+        "names_exact": true,
+        "required_groups_exact": true,
+        "shopping_list_exact": false,
+        "match_pct_exact": false,
+        "target_in_top3": false,
+        "query_unchanged_before_selection": true
+      }
+    },
+    {
+      "id": "T03",
+      "kind": "typo",
+      "source": "constructed",
+      "line": "margarin",
+      "names": [
+        "margarin"
+      ],
+      "required": [
+        [
+          "margarin"
+        ]
+      ],
+      "stock": [
+        "margarin"
+      ],
+      "typo": "margairn",
+      "error": "transposition",
+      "expected": {
+        "required_groups": [
+          [
+            "margarin"
+          ],
+          [
+            "pisang"
+          ]
+        ],
+        "missing": [],
+        "match_pct": 100.0
+      },
+      "actual": {
+        "names": [
+          "margarin",
+          "pisang"
+        ],
+        "required_groups": [
+          [
+            "margarin"
+          ],
+          [
+            "pisang"
+          ]
+        ],
+        "missing": [],
+        "match_pct": 100.0,
+        "suggestions": [
+          {
+            "original": "margairn",
+            "candidates": [
+              "margarin"
+            ]
+          }
+        ],
+        "target_rank": 1,
+        "resolved_before": "pisang, margairn",
+        "resolved_after": "pisang, margarin"
+      },
+      "checks": {
+        "names_exact": true,
+        "required_groups_exact": true,
+        "shopping_list_exact": true,
+        "match_pct_exact": true,
+        "target_in_top3": true,
+        "query_unchanged_before_selection": true
+      }
+    },
+    {
+      "id": "T04",
+      "kind": "typo",
+      "source": "constructed",
+      "line": "bawang putih",
+      "names": [
+        "bawang putih"
+      ],
+      "required": [
+        [
+          "bawang putih"
+        ]
+      ],
+      "stock": [
+        "bawang putih"
+      ],
+      "typo": "bawangg puti",
+      "error": "two_errors",
+      "expected": {
+        "required_groups": [
+          [
+            "bawang putih"
+          ],
+          [
+            "pisang"
+          ]
+        ],
+        "missing": [],
+        "match_pct": 100.0
+      },
+      "actual": {
+        "names": [
+          "bawang putih",
+          "pisang"
+        ],
+        "required_groups": [
+          [
+            "bawang putih"
+          ],
+          [
+            "pisang"
+          ]
+        ],
+        "missing": [],
+        "match_pct": 100.0,
+        "suggestions": [
+          {
+            "original": "bawangg puti",
+            "candidates": [
+              "bawang putih"
+            ]
+          }
+        ],
+        "target_rank": 1,
+        "resolved_before": "pisang, bawangg puti",
+        "resolved_after": "pisang, bawang putih"
+      },
+      "checks": {
+        "names_exact": true,
+        "required_groups_exact": true,
+        "shopping_list_exact": true,
+        "match_pct_exact": true,
+        "target_in_top3": true,
+        "query_unchanged_before_selection": true
+      }
+    },
+    {
+      "id": "T05",
+      "kind": "typo",
+      "source": "constructed",
+      "line": "seledri",
+      "names": [
+        "seledri"
+      ],
+      "required": [
+        [
+          "seledri"
+        ]
+      ],
+      "stock": [
+        "seledri"
+      ],
+      "typo": "seledrih",
+      "error": "insertion",
+      "expected": {
+        "required_groups": [
+          [
+            "pisang"
+          ],
+          [
+            "seledri"
+          ]
+        ],
+        "missing": [],
+        "match_pct": 100.0
+      },
+      "actual": {
+        "names": [
+          "pisang",
+          "seledri"
+        ],
+        "required_groups": [
+          [
+            "pisang"
+          ],
+          [
+            "seledri"
+          ]
+        ],
+        "missing": [],
+        "match_pct": 100.0,
+        "suggestions": [
+          {
+            "original": "seledrih",
+            "candidates": [
+              "seledri"
+            ]
+          }
+        ],
+        "target_rank": 1,
+        "resolved_before": "pisang, seledrih",
+        "resolved_after": "pisang, seledri"
+      },
+      "checks": {
+        "names_exact": true,
+        "required_groups_exact": true,
+        "shopping_list_exact": true,
+        "match_pct_exact": true,
+        "target_in_top3": true,
+        "query_unchanged_before_selection": true
+      }
+    }
+  ],
+  "current": [
+    {
+      "id": "O01",
+      "kind": "optional",
+      "source": [
+        2078,
+        11
+      ],
+      "line": "4 buah cabe galak [opsional bagi yang suka agak pedas]",
+      "names": [
+        "cabai galak"
+      ],
+      "required": [],
+      "stock": [],
+      "expected": {
+        "required_groups": [
+          [
+            "pisang"
+          ]
+        ],
+        "missing": [],
+        "match_pct": 100.0
+      },
+      "actual": {
+        "names": [
+          "cabai galak",
+          "pisang"
+        ],
+        "required_groups": [
+          [
+            "pisang"
+          ]
+        ],
+        "missing": [],
+        "match_pct": 100.0,
+        "suggestions": [],
+        "target_rank": null,
+        "resolved_before": "pisang",
+        "resolved_after": "pisang"
+      },
+      "checks": {
+        "names_exact": true,
+        "required_groups_exact": true,
+        "shopping_list_exact": true,
+        "match_pct_exact": true
+      }
+    },
+    {
+      "id": "O02",
+      "kind": "optional",
+      "source": [
+        15476,
+        12
+      ],
+      "line": "Secukupnya irisan bawang bombai [opsional]",
+      "names": [
+        "bawang bombai"
+      ],
+      "required": [],
+      "stock": [],
+      "expected": {
+        "required_groups": [
+          [
+            "pisang"
+          ]
+        ],
+        "missing": [],
+        "match_pct": 100.0
+      },
+      "actual": {
+        "names": [
+          "bawang bombay",
+          "pisang"
+        ],
+        "required_groups": [
+          [
+            "pisang"
+          ]
+        ],
+        "missing": [],
+        "match_pct": 100.0,
+        "suggestions": [],
+        "target_rank": null,
+        "resolved_before": "pisang",
+        "resolved_after": "pisang"
+      },
+      "checks": {
+        "names_exact": false,
+        "required_groups_exact": true,
+        "shopping_list_exact": true,
+        "match_pct_exact": true
+      }
+    },
+    {
+      "id": "O03",
+      "kind": "optional",
+      "source": [
+        15483,
+        16
+      ],
+      "line": "1 ruas Lengkuas (#optional)",
+      "names": [
+        "lengkuas"
+      ],
+      "required": [],
+      "stock": [],
+      "expected": {
+        "required_groups": [
+          [
+            "pisang"
+          ]
+        ],
+        "missing": [],
+        "match_pct": 100.0
+      },
+      "actual": {
+        "names": [
+          "lengkuas",
+          "pisang"
+        ],
+        "required_groups": [
+          [
+            "lengkuas"
+          ],
+          [
+            "pisang"
+          ]
+        ],
+        "missing": [
+          "lengkuas"
+        ],
+        "match_pct": 50.0,
+        "suggestions": [],
+        "target_rank": null,
+        "resolved_before": "pisang",
+        "resolved_after": "pisang"
+      },
+      "checks": {
+        "names_exact": true,
+        "required_groups_exact": false,
+        "shopping_list_exact": false,
+        "match_pct_exact": false
+      }
+    },
+    {
+      "id": "O04",
+      "kind": "optional",
+      "source": [
+        859,
+        12
+      ],
+      "line": "1 buah cabe (optional kalau suka pedes bisa ditambah)",
+      "names": [
+        "cabai"
+      ],
+      "required": [],
+      "stock": [],
+      "expected": {
+        "required_groups": [
+          [
+            "pisang"
+          ]
+        ],
+        "missing": [],
+        "match_pct": 100.0
+      },
+      "actual": {
+        "names": [
+          "cabai",
+          "pisang"
+        ],
+        "required_groups": [
+          [
+            "pisang"
+          ]
+        ],
+        "missing": [],
+        "match_pct": 100.0,
+        "suggestions": [],
+        "target_rank": null,
+        "resolved_before": "pisang",
+        "resolved_after": "pisang"
+      },
+      "checks": {
+        "names_exact": true,
+        "required_groups_exact": true,
+        "shopping_list_exact": true,
+        "match_pct_exact": true
+      }
+    },
+    {
+      "id": "O05",
+      "kind": "optional",
+      "source": "constructed",
+      "line": "kacang tanah [boleh skip kalau kurang suka aroma dan rasa kacang] dan tempe",
+      "names": [
+        "kacang tanah",
+        "tempe"
+      ],
+      "required": [
+        [
+          "tempe"
+        ]
+      ],
+      "stock": [
+        "tempe"
+      ],
+      "expected": {
+        "required_groups": [
+          [
+            "pisang"
+          ],
+          [
+            "tempe"
+          ]
+        ],
+        "missing": [],
+        "match_pct": 100.0
+      },
+      "actual": {
+        "names": [
+          "kacang tanah",
+          "pisang",
+          "tempe"
+        ],
+        "required_groups": [
+          [
+            "pisang"
+          ],
+          [
+            "tempe"
+          ]
+        ],
+        "missing": [],
+        "match_pct": 100.0,
+        "suggestions": [],
+        "target_rank": null,
+        "resolved_before": "pisang, tempe",
+        "resolved_after": "pisang, tempe"
+      },
+      "checks": {
+        "names_exact": true,
+        "required_groups_exact": true,
+        "shopping_list_exact": true,
+        "match_pct_exact": true
+      }
+    },
+    {
+      "id": "A01",
+      "kind": "alternative",
+      "source": [
+        14984,
+        5
+      ],
+      "line": "4 buah cabai keriting atau sesuaikan selera",
+      "names": [
+        "cabai keriting"
+      ],
+      "required": [
+        [
+          "cabai keriting"
+        ]
+      ],
+      "stock": [],
+      "expected": {
+        "required_groups": [
+          [
+            "cabai keriting"
+          ],
+          [
+            "pisang"
+          ]
+        ],
+        "missing": [
+          "cabai keriting"
+        ],
+        "match_pct": 50.0
+      },
+      "actual": {
+        "names": [
+          "cabai keriting",
+          "pisang",
+          "sesuaikan"
+        ],
+        "required_groups": [
+          [
+            "cabai keriting",
+            "sesuaikan"
+          ],
+          [
+            "pisang"
+          ]
+        ],
+        "missing": [
+          "cabai keriting atau sesuaikan"
+        ],
+        "match_pct": 50.0,
+        "suggestions": [],
+        "target_rank": null,
+        "resolved_before": "pisang",
+        "resolved_after": "pisang"
+      },
+      "checks": {
+        "names_exact": false,
+        "required_groups_exact": false,
+        "shopping_list_exact": false,
+        "match_pct_exact": true
+      }
+    },
+    {
+      "id": "A02",
+      "kind": "alternative",
+      "source": [
+        62520,
+        4
+      ],
+      "line": "1 blok bumbu kari (15 gr) atau bumbu instan kari bubuk (sesuai selera)",
+      "names": [
+        "bumbu kari",
+        "bumbu instan kari bubuk"
+      ],
+      "required": [
+        [
+          "bumbu kari",
+          "bumbu instan kari bubuk"
+        ]
+      ],
+      "stock": [
+        "bumbu kari"
+      ],
+      "expected": {
+        "required_groups": [
+          [
+            "bumbu instan kari bubuk",
+            "bumbu kari"
+          ],
+          [
+            "pisang"
+          ]
+        ],
+        "missing": [],
+        "match_pct": 100.0
+      },
+      "actual": {
+        "names": [
+          "blok bumbu kari",
+          "bumbu instan kari bubuk",
+          "pisang"
+        ],
+        "required_groups": [
+          [
+            "blok bumbu kari",
+            "bumbu instan kari bubuk"
+          ],
+          [
+            "pisang"
+          ]
+        ],
+        "missing": [
+          "blok bumbu kari atau bumbu instan kari bubuk"
+        ],
+        "match_pct": 50.0,
+        "suggestions": [],
+        "target_rank": null,
+        "resolved_before": "pisang, bumbu kari",
+        "resolved_after": "pisang, bumbu kari"
+      },
+      "checks": {
+        "names_exact": false,
+        "required_groups_exact": false,
+        "shopping_list_exact": false,
+        "match_pct_exact": false
+      }
+    },
+    {
+      "id": "A03",
+      "kind": "alternative",
+      "source": [
+        62203,
+        19
+      ],
+      "line": "Secukupnya irisan sawi hijau atau bisa pakai pokcoy",
+      "names": [
+        "sawi hijau",
+        "pakcoy"
+      ],
+      "required": [
+        [
+          "sawi hijau",
+          "pakcoy"
+        ]
+      ],
+      "stock": [
+        "pakcoy"
+      ],
+      "expected": {
+        "required_groups": [
+          [
+            "pakcoy",
+            "sawi hijau"
+          ],
+          [
+            "pisang"
+          ]
+        ],
+        "missing": [],
+        "match_pct": 100.0
+      },
+      "actual": {
+        "names": [
+          "bisa pakai pakcoy",
+          "pisang",
+          "sawi hijau"
+        ],
+        "required_groups": [
+          [
+            "bisa pakai pakcoy",
+            "sawi hijau"
+          ],
+          [
+            "pisang"
+          ]
+        ],
+        "missing": [
+          "bisa pakai pakcoy atau sawi hijau"
+        ],
+        "match_pct": 50.0,
+        "suggestions": [],
+        "target_rank": null,
+        "resolved_before": "pisang, pakcoy",
+        "resolved_after": "pisang, pakcoy"
+      },
+      "checks": {
+        "names_exact": false,
+        "required_groups_exact": false,
+        "shopping_list_exact": false,
+        "match_pct_exact": false
+      }
+    },
+    {
+      "id": "A04",
+      "kind": "alternative",
+      "source": [
+        7867,
+        6
+      ],
+      "line": "1 sdm butter atau mentega",
+      "names": [
+        "mentega"
+      ],
+      "required": [
+        [
+          "mentega"
+        ]
+      ],
+      "stock": [],
+      "expected": {
+        "required_groups": [
+          [
+            "mentega"
+          ],
+          [
+            "pisang"
+          ]
+        ],
+        "missing": [
+          "mentega"
+        ],
+        "match_pct": 50.0
+      },
+      "actual": {
+        "names": [
+          "butter",
+          "mentega",
+          "pisang"
+        ],
+        "required_groups": [
+          [
+            "butter",
+            "mentega"
+          ],
+          [
+            "pisang"
+          ]
+        ],
+        "missing": [
+          "butter atau mentega"
+        ],
+        "match_pct": 50.0,
+        "suggestions": [],
+        "target_rank": null,
+        "resolved_before": "pisang",
+        "resolved_after": "pisang"
+      },
+      "checks": {
+        "names_exact": false,
+        "required_groups_exact": false,
+        "shopping_list_exact": false,
+        "match_pct_exact": true
+      }
+    },
+    {
+      "id": "A05",
+      "kind": "alternative",
+      "source": [
+        46465,
+        16
+      ],
+      "line": "2 cm kunyit atau 1 sendok makan kunyit bubuk",
+      "names": [
+        "kunyit",
+        "kunyit bubuk"
+      ],
+      "required": [
+        [
+          "kunyit",
+          "kunyit bubuk"
+        ]
+      ],
+      "stock": [
+        "kunyit bubuk"
+      ],
+      "expected": {
+        "required_groups": [
+          [
+            "kunyit",
+            "kunyit bubuk"
+          ],
+          [
+            "pisang"
+          ]
+        ],
+        "missing": [],
+        "match_pct": 100.0
+      },
+      "actual": {
+        "names": [
+          "kunyit",
+          "kunyit bubuk",
+          "pisang"
+        ],
+        "required_groups": [
+          [
+            "kunyit",
+            "kunyit bubuk"
+          ],
+          [
+            "pisang"
+          ]
+        ],
+        "missing": [],
+        "match_pct": 100.0,
+        "suggestions": [],
+        "target_rank": null,
+        "resolved_before": "pisang, kunyit bubuk",
+        "resolved_after": "pisang, kunyit bubuk"
+      },
+      "checks": {
+        "names_exact": true,
+        "required_groups_exact": true,
+        "shopping_list_exact": true,
+        "match_pct_exact": true
+      }
+    },
+    {
+      "id": "V01",
+      "kind": "valid",
+      "source": [
+        57202,
+        1
+      ],
+      "line": "500 g Tepung tapioka",
+      "names": [
+        "tepung tapioka"
+      ],
+      "required": [
+        [
+          "tepung tapioka"
+        ]
+      ],
+      "stock": [
+        "tepung tapioka"
+      ],
+      "expected": {
+        "required_groups": [
+          [
+            "pisang"
+          ],
+          [
+            "tepung tapioka"
+          ]
+        ],
+        "missing": [],
+        "match_pct": 100.0
+      },
+      "actual": {
+        "names": [
+          "pisang",
+          "tepung tapioka"
+        ],
+        "required_groups": [
+          [
+            "pisang"
+          ],
+          [
+            "tepung tapioka"
+          ]
+        ],
+        "missing": [],
+        "match_pct": 100.0,
+        "suggestions": [],
+        "target_rank": null,
+        "resolved_before": "pisang, tepung tapioka",
+        "resolved_after": "pisang, tepung tapioka"
+      },
+      "checks": {
+        "names_exact": true,
+        "required_groups_exact": true,
+        "shopping_list_exact": true,
+        "match_pct_exact": true,
+        "no_spurious_suggestion": true
+      }
+    },
+    {
+      "id": "V02",
+      "kind": "valid",
+      "source": [
+        63105,
+        3
+      ],
+      "line": "1 sdm saos bulgogi",
+      "names": [
+        "saus bulgogi"
+      ],
+      "required": [
+        [
+          "saus bulgogi"
+        ]
+      ],
+      "stock": [
+        "saus bulgogi"
+      ],
+      "expected": {
+        "required_groups": [
+          [
+            "pisang"
+          ],
+          [
+            "saus bulgogi"
+          ]
+        ],
+        "missing": [],
+        "match_pct": 100.0
+      },
+      "actual": {
+        "names": [
+          "pisang",
+          "saos bulgogi"
+        ],
+        "required_groups": [
+          [
+            "pisang"
+          ],
+          [
+            "saos bulgogi"
+          ]
+        ],
+        "missing": [
+          "saos bulgogi"
+        ],
+        "match_pct": 50.0,
+        "suggestions": [],
+        "target_rank": null,
+        "resolved_before": "pisang, saus bulgogi",
+        "resolved_after": "pisang, saus bulgogi"
+      },
+      "checks": {
+        "names_exact": false,
+        "required_groups_exact": false,
+        "shopping_list_exact": false,
+        "match_pct_exact": false,
+        "no_spurious_suggestion": true
+      }
+    },
+    {
+      "id": "V03",
+      "kind": "valid",
+      "source": [
+        41878,
+        1
+      ],
+      "line": "500 g daging sapi has dalam",
+      "names": [
+        "daging sapi has dalam"
+      ],
+      "required": [
+        [
+          "daging sapi has dalam"
+        ]
+      ],
+      "stock": [
+        "daging sapi has dalam"
+      ],
+      "expected": {
+        "required_groups": [
+          [
+            "daging sapi has dalam"
+          ],
+          [
+            "pisang"
+          ]
+        ],
+        "missing": [],
+        "match_pct": 100.0
+      },
+      "actual": {
+        "names": [
+          "daging sapi daging sapi",
+          "pisang"
+        ],
+        "required_groups": [
+          [
+            "daging sapi daging sapi"
+          ],
+          [
+            "pisang"
+          ]
+        ],
+        "missing": [],
+        "match_pct": 100.0,
+        "suggestions": [],
+        "target_rank": null,
+        "resolved_before": "pisang, daging sapi has dalam",
+        "resolved_after": "pisang, daging sapi has dalam"
+      },
+      "checks": {
+        "names_exact": false,
+        "required_groups_exact": false,
+        "shopping_list_exact": true,
+        "match_pct_exact": true,
+        "no_spurious_suggestion": true
+      }
+    },
+    {
+      "id": "V04",
+      "kind": "valid",
+      "source": [
+        39024,
+        13
+      ],
+      "line": "1 sdt kas kas",
+      "names": [
+        "kas kas"
+      ],
+      "required": [
+        [
+          "kas kas"
+        ]
+      ],
+      "stock": [
+        "kas kas"
+      ],
+      "expected": {
+        "required_groups": [
+          [
+            "kas kas"
+          ],
+          [
+            "pisang"
+          ]
+        ],
+        "missing": [],
+        "match_pct": 100.0
+      },
+      "actual": {
+        "names": [
+          "kas",
+          "pisang"
+        ],
+        "required_groups": [
+          [
+            "kas"
+          ],
+          [
+            "pisang"
+          ]
+        ],
+        "missing": [],
+        "match_pct": 100.0,
+        "suggestions": [],
+        "target_rank": null,
+        "resolved_before": "pisang, kas kas",
+        "resolved_after": "pisang, kas kas"
+      },
+      "checks": {
+        "names_exact": false,
+        "required_groups_exact": false,
+        "shopping_list_exact": true,
+        "match_pct_exact": true,
+        "no_spurious_suggestion": true
+      }
+    },
+    {
+      "id": "V05",
+      "kind": "valid",
+      "source": [
+        65173,
+        5
+      ],
+      "line": "1 buah lemon",
+      "names": [
+        "lemon"
+      ],
+      "required": [
+        [
+          "lemon"
+        ]
+      ],
+      "stock": [
+        "lemon"
+      ],
+      "expected": {
+        "required_groups": [
+          [
+            "lemon"
+          ],
+          [
+            "pisang"
+          ]
+        ],
+        "missing": [],
+        "match_pct": 100.0
+      },
+      "actual": {
+        "names": [
+          "lemon",
+          "pisang"
+        ],
+        "required_groups": [
+          [
+            "lemon"
+          ],
+          [
+            "pisang"
+          ]
+        ],
+        "missing": [],
+        "match_pct": 100.0,
+        "suggestions": [],
+        "target_rank": null,
+        "resolved_before": "pisang, lemon",
+        "resolved_after": "pisang, lemon"
+      },
+      "checks": {
+        "names_exact": true,
+        "required_groups_exact": true,
+        "shopping_list_exact": true,
+        "match_pct_exact": true,
+        "no_spurious_suggestion": true
+      }
+    },
+    {
+      "id": "T01",
+      "kind": "typo",
+      "source": "constructed",
+      "line": "cabai rawit",
+      "names": [
+        "cabai rawit"
+      ],
+      "required": [
+        [
+          "cabai rawit"
+        ]
+      ],
+      "stock": [
+        "cabai rawit"
+      ],
+      "typo": "cabai rawwit",
+      "error": "insertion",
+      "expected": {
+        "required_groups": [
+          [
+            "cabai rawit"
+          ],
+          [
+            "pisang"
+          ]
+        ],
+        "missing": [],
+        "match_pct": 100.0
+      },
+      "actual": {
+        "names": [
+          "cabai rawit",
+          "pisang"
+        ],
+        "required_groups": [
+          [
+            "cabai rawit"
+          ],
+          [
+            "pisang"
+          ]
+        ],
+        "missing": [],
+        "match_pct": 100.0,
+        "suggestions": [
+          {
+            "original": "cabai rawwit",
+            "candidates": [
+              "cabai rawit"
+            ]
+          }
+        ],
+        "target_rank": 1,
+        "resolved_before": "pisang, cabai rawwit",
+        "resolved_after": "pisang, cabai rawit"
+      },
+      "checks": {
+        "names_exact": true,
+        "required_groups_exact": true,
+        "shopping_list_exact": true,
+        "match_pct_exact": true,
+        "target_in_top3": true,
+        "query_unchanged_before_selection": true
+      }
+    },
+    {
+      "id": "T02",
+      "kind": "typo",
+      "source": "constructed",
+      "line": "minyak wijen",
+      "names": [
+        "minyak wijen"
+      ],
+      "required": [
+        [
+          "minyak wijen"
+        ]
+      ],
+      "stock": [
+        "minyak wijen"
+      ],
+      "typo": "minyakwijen",
+      "error": "missing_space",
+      "expected": {
+        "required_groups": [
+          [
+            "minyak wijen"
+          ],
+          [
+            "pisang"
+          ]
+        ],
+        "missing": [],
+        "match_pct": 100.0
+      },
+      "actual": {
+        "names": [
+          "minyak wijen",
+          "pisang"
+        ],
+        "required_groups": [
+          [
+            "minyak wijen"
+          ],
+          [
+            "pisang"
+          ]
+        ],
+        "missing": [
+          "minyak wijen"
+        ],
+        "match_pct": 50.0,
+        "suggestions": [],
+        "target_rank": null,
+        "resolved_before": "pisang, minyakwijen",
+        "resolved_after": "pisang, minyakwijen"
+      },
+      "checks": {
+        "names_exact": true,
+        "required_groups_exact": true,
+        "shopping_list_exact": false,
+        "match_pct_exact": false,
+        "target_in_top3": false,
+        "query_unchanged_before_selection": true
+      }
+    },
+    {
+      "id": "T03",
+      "kind": "typo",
+      "source": "constructed",
+      "line": "margarin",
+      "names": [
+        "margarin"
+      ],
+      "required": [
+        [
+          "margarin"
+        ]
+      ],
+      "stock": [
+        "margarin"
+      ],
+      "typo": "margairn",
+      "error": "transposition",
+      "expected": {
+        "required_groups": [
+          [
+            "margarin"
+          ],
+          [
+            "pisang"
+          ]
+        ],
+        "missing": [],
+        "match_pct": 100.0
+      },
+      "actual": {
+        "names": [
+          "margarin",
+          "pisang"
+        ],
+        "required_groups": [
+          [
+            "margarin"
+          ],
+          [
+            "pisang"
+          ]
+        ],
+        "missing": [],
+        "match_pct": 100.0,
+        "suggestions": [
+          {
+            "original": "margairn",
+            "candidates": [
+              "margarin"
+            ]
+          }
+        ],
+        "target_rank": 1,
+        "resolved_before": "pisang, margairn",
+        "resolved_after": "pisang, margarin"
+      },
+      "checks": {
+        "names_exact": true,
+        "required_groups_exact": true,
+        "shopping_list_exact": true,
+        "match_pct_exact": true,
+        "target_in_top3": true,
+        "query_unchanged_before_selection": true
+      }
+    },
+    {
+      "id": "T04",
+      "kind": "typo",
+      "source": "constructed",
+      "line": "bawang putih",
+      "names": [
+        "bawang putih"
+      ],
+      "required": [
+        [
+          "bawang putih"
+        ]
+      ],
+      "stock": [
+        "bawang putih"
+      ],
+      "typo": "bawangg puti",
+      "error": "two_errors",
+      "expected": {
+        "required_groups": [
+          [
+            "bawang putih"
+          ],
+          [
+            "pisang"
+          ]
+        ],
+        "missing": [],
+        "match_pct": 100.0
+      },
+      "actual": {
+        "names": [
+          "bawang putih",
+          "pisang"
+        ],
+        "required_groups": [
+          [
+            "bawang putih"
+          ],
+          [
+            "pisang"
+          ]
+        ],
+        "missing": [],
+        "match_pct": 100.0,
+        "suggestions": [
+          {
+            "original": "bawangg puti",
+            "candidates": [
+              "bawang putih"
+            ]
+          }
+        ],
+        "target_rank": 1,
+        "resolved_before": "pisang, bawangg puti",
+        "resolved_after": "pisang, bawang putih"
+      },
+      "checks": {
+        "names_exact": true,
+        "required_groups_exact": true,
+        "shopping_list_exact": true,
+        "match_pct_exact": true,
+        "target_in_top3": true,
+        "query_unchanged_before_selection": true
+      }
+    },
+    {
+      "id": "T05",
+      "kind": "typo",
+      "source": "constructed",
+      "line": "seledri",
+      "names": [
+        "seledri"
+      ],
+      "required": [
+        [
+          "seledri"
+        ]
+      ],
+      "stock": [
+        "seledri"
+      ],
+      "typo": "seledrih",
+      "error": "insertion",
+      "expected": {
+        "required_groups": [
+          [
+            "pisang"
+          ],
+          [
+            "seledri"
+          ]
+        ],
+        "missing": [],
+        "match_pct": 100.0
+      },
+      "actual": {
+        "names": [
+          "pisang",
+          "seledri"
+        ],
+        "required_groups": [
+          [
+            "pisang"
+          ],
+          [
+            "seledri"
+          ]
+        ],
+        "missing": [],
+        "match_pct": 100.0,
+        "suggestions": [
+          {
+            "original": "seledrih",
+            "candidates": [
+              "seledri"
+            ]
+          }
+        ],
+        "target_rank": 1,
+        "resolved_before": "pisang, seledrih",
+        "resolved_after": "pisang, seledri"
+      },
+      "checks": {
+        "names_exact": true,
+        "required_groups_exact": true,
+        "shopping_list_exact": true,
+        "match_pct_exact": true,
+        "target_in_top3": true,
+        "query_unchanged_before_selection": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+left,right,metric,split,query_count,family_count,wins,ties,losses,mean_delta
+SisaRasa Hybrid,Set-Overlap,AP@10,dev,36,35,6,26,4,0.03808862433862434
+SisaRasa Hybrid,Set-Overlap,nDCG@10,dev,36,35,7,11,18,-0.02344485767397776
+SisaRasa Hybrid,TF-IDF Cosine,AP@10,dev,36,35,24,12,0,0.2977369929453263
+SisaRasa Hybrid,TF-IDF Cosine,nDCG@10,dev,36,35,35,1,0,0.2579573730787615
+SisaRasa Hybrid,BM25,AP@10,dev,36,35,17,19,0,0.22231371252204588
+SisaRasa Hybrid,BM25,nDCG@10,dev,36,35,35,1,0,0.2832204550268032
+SisaRasa Hybrid,Set-Overlap,AP@10,test,12,12,2,8,2,-0.027443783068783076
+SisaRasa Hybrid,Set-Overlap,nDCG@10,test,12,12,3,1,8,-0.04928797190283144
+SisaRasa Hybrid,TF-IDF Cosine,AP@10,test,12,12,9,3,0,0.35793650793650794
+SisaRasa Hybrid,TF-IDF Cosine,nDCG@10,test,12,12,12,0,0,0.31947381123809243
+SisaRasa Hybrid,BM25,AP@10,test,12,12,9,3,0,0.3377480158730159
+SisaRasa Hybrid,BM25,nDCG@10,test,12,12,12,0,0,0.40418287046944396

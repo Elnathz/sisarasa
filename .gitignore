@@ -82,6 +82,8 @@ desktop.ini
 .idea/
 /.claude/
 /CLAUDE.md
+/AGENTS.md
+/graphify-out/
 *.sublime-project
 *.sublime-workspace
 

@@ -1,0 +1,11 @@
+{
+  "run_id": "parser-manual-audit-20261128T103839292344Z-66dce9d7",
+  "status": "failed",
+  "input_commit": "66dce9d71bbc10d9d4c572fa925640dbfbbb01e2",
+  "fixture": "documents/sisarasa_v4_audit_parser.json",
+  "fixture_sha256": "1167e31e1de26de082d8b9e2e1ab1aa11289705c389cb4856d9d2d5b3aeba7e7",
+  "phase": "loading baseline SetOverlapRetriever",
+  "error": "NameError: name 'IndonesianIngredientParser' is not defined",
+  "predictions_written": false,
+  "recorded_utc": "2026-11-28T10:38:39.292344+00:00"
+}

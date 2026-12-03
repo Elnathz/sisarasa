@@ -1,0 +1,21 @@
+{
+  "run_id": "parser-manual-audit-20261128T112457694945Z-a2dd02de",
+  "created_utc": "2026-11-28T11:24:57.694945+00:00",
+  "input_commit": "a2dd02de990c0617b0b2a054cbf811aa9a842f26",
+  "fixture": "documents/sisarasa_v4_audit_parser_holdout.json",
+  "fixture_sha256": "7b27b8fc66cf5efc780b46cb56813821c475b9b632f8a9316ca7caa49628444e",
+  "status": "exploratory_prelabelled_holdout_no_human_review",
+  "scope": "Check whether the parser batch transfers to new cases. Labels were assigned from raw text before evaluation and were not validated by human annotators. Labels cover ingredient names, optional status and alternative groups. Quantities are outside this evaluation.",
+  "baseline": {
+    "input_commit": "98ecfd73ef2d142e2135389424e96f685ebdc749",
+    "parser_source_sha256": "044f1d2ad96b3ec1a220437dadb3c82f334c21c1a8f813dcfcdbd16bf3e8fbe3",
+    "normalization_version": "sisarasa_v4_normalization_7",
+    "query_processing_version": "sisarasa_v4_suggestions_5"
+  },
+  "current": {
+    "input_commit": "a2dd02de990c0617b0b2a054cbf811aa9a842f26",
+    "parser_source_sha256": "04dc7bc2cb1c7a01f22f5ff6408fb39eed8cf84bcc3ab472f16cd43a9517062c",
+    "normalization_version": "sisarasa_v4_normalization_8",
+    "query_processing_version": "sisarasa_v4_suggestions_6"
+  }
+}

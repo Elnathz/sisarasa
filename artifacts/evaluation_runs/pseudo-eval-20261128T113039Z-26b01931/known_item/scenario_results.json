@@ -1,0 +1,98 @@
+{
+  "BM25": {
+    "dev": {
+      "known_item": {
+        "Hit@10": 0.1667,
+        "Hit@5": 0.1111,
+        "Latency (ms)": 11.9581,
+        "MRR@10": 0.0914,
+        "query_count": 36,
+        "zero_idcg_queries": null,
+        "zero_relevant_queries": 0
+      }
+    },
+    "test": {
+      "known_item": {
+        "Hit@10": 0.3333,
+        "Hit@5": 0.0833,
+        "Latency (ms)": 11.2539,
+        "MRR@10": 0.1149,
+        "query_count": 12,
+        "zero_idcg_queries": null,
+        "zero_relevant_queries": 0
+      }
+    }
+  },
+  "Set-Overlap": {
+    "dev": {
+      "known_item": {
+        "Hit@10": 0.0278,
+        "Hit@5": 0.0278,
+        "Latency (ms)": 11.7583,
+        "MRR@10": 0.0278,
+        "query_count": 36,
+        "zero_idcg_queries": null,
+        "zero_relevant_queries": 0
+      }
+    },
+    "test": {
+      "known_item": {
+        "Hit@10": 0.0833,
+        "Hit@5": 0.0833,
+        "Latency (ms)": 10.6307,
+        "MRR@10": 0.0833,
+        "query_count": 12,
+        "zero_idcg_queries": null,
+        "zero_relevant_queries": 0
+      }
+    }
+  },
+  "SisaRasa Hybrid": {
+    "dev": {
+      "known_item": {
+        "Hit@10": 0.1389,
+        "Hit@5": 0.0833,
+        "Latency (ms)": 103.4942,
+        "MRR@10": 0.076,
+        "query_count": 36,
+        "zero_idcg_queries": null,
+        "zero_relevant_queries": 0
+      }
+    },
+    "test": {
+      "known_item": {
+        "Hit@10": 0.0833,
+        "Hit@5": 0.0833,
+        "Latency (ms)": 103.8978,
+        "MRR@10": 0.0833,
+        "query_count": 12,
+        "zero_idcg_queries": null,
+        "zero_relevant_queries": 0
+      }
+    }
+  },
+  "TF-IDF Cosine": {
+    "dev": {
+      "known_item": {
+        "Hit@10": 0.0556,
+        "Hit@5": 0.0,
+        "Latency (ms)": 45.2125,
+        "MRR@10": 0.0086,
+        "query_count": 36,
+        "zero_idcg_queries": null,
+        "zero_relevant_queries": 0
+      }
+    },
+    "test": {
+      "known_item": {
+        "Hit@10": 0.0,
+        "Hit@5": 0.0,
+        "Latency (ms)": 43.515,
+        "MRR@10": 0.0,
+        "query_count": 12,
+        "zero_idcg_queries": null,
+        "zero_relevant_queries": 0
+      }
+    }
+  }
+}

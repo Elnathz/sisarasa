@@ -1,0 +1,33 @@
+{
+  "version": "sisarasa_v4_parser_audit_1",
+  "status": "exploratory_single_assistant_annotation",
+  "baseline_commit": "fd540fe7108caac40013397ae83dce7f44dfebe4",
+  "scope": "Compare name extraction, required groups, shopping lists, coverage, and spelling on frozen Indonesian cases. An assistant assigned labels from the input text before reading predictions. No human annotator verified the labels.",
+  "sampling": "Purposive subset of corpus ingredient lines shortlisted with seed 2841, three targeted optional cases including one constructed case, and five constructed typo cases. Source coordinates are one-based data row and ingredient line in indonesian_recipes.parquet. This pilot does not estimate prevalence or population accuracy.",
+  "references": [
+    "https://aclanthology.org/2024.lrec-main.406/",
+    "https://aclanthology.org/2023.acl-industry.66/"
+  ],
+  "cases": [
+    {"id":"O01","kind":"optional","source":[2078,11],"line":"4 buah cabe galak [opsional bagi yang suka agak pedas]","names":["cabai galak"],"required":[],"stock":[]},
+    {"id":"O02","kind":"optional","source":[15476,12],"line":"Secukupnya irisan bawang bombai [opsional]","names":["bawang bombai"],"required":[],"stock":[]},
+    {"id":"O03","kind":"optional","source":[15483,16],"line":"1 ruas Lengkuas (#optional)","names":["lengkuas"],"required":[],"stock":[]},
+    {"id":"O04","kind":"optional","source":[859,12],"line":"1 buah cabe (optional kalau suka pedes bisa ditambah)","names":["cabai"],"required":[],"stock":[]},
+    {"id":"O05","kind":"optional","source":"constructed","line":"kacang tanah [boleh skip kalau kurang suka aroma dan rasa kacang] dan tempe","names":["kacang tanah","tempe"],"required":[["tempe"]],"stock":["tempe"]},
+    {"id":"A01","kind":"alternative","source":[14984,5],"line":"4 buah cabai keriting atau sesuaikan selera","names":["cabai keriting"],"required":[["cabai keriting"]],"stock":[]},
+    {"id":"A02","kind":"alternative","source":[62520,4],"line":"1 blok bumbu kari (15 gr) atau bumbu instan kari bubuk (sesuai selera)","names":["bumbu kari","bumbu instan kari bubuk"],"required":[["bumbu kari","bumbu instan kari bubuk"]],"stock":["bumbu kari"]},
+    {"id":"A03","kind":"alternative","source":[62203,19],"line":"Secukupnya irisan sawi hijau atau bisa pakai pokcoy","names":["sawi hijau","pakcoy"],"required":[["sawi hijau","pakcoy"]],"stock":["pakcoy"]},
+    {"id":"A04","kind":"alternative","source":[7867,6],"line":"1 sdm butter atau mentega","names":["mentega"],"required":[["mentega"]],"stock":[]},
+    {"id":"A05","kind":"alternative","source":[46465,16],"line":"2 cm kunyit atau 1 sendok makan kunyit bubuk","names":["kunyit","kunyit bubuk"],"required":[["kunyit","kunyit bubuk"]],"stock":["kunyit bubuk"]},
+    {"id":"V01","kind":"valid","source":[57202,1],"line":"500 g Tepung tapioka","names":["tepung tapioka"],"required":[["tepung tapioka"]],"stock":["tepung tapioka"]},
+    {"id":"V02","kind":"valid","source":[63105,3],"line":"1 sdm saos bulgogi","names":["saus bulgogi"],"required":[["saus bulgogi"]],"stock":["saus bulgogi"]},
+    {"id":"V03","kind":"valid","source":[41878,1],"line":"500 g daging sapi has dalam","names":["daging sapi has dalam"],"required":[["daging sapi has dalam"]],"stock":["daging sapi has dalam"]},
+    {"id":"V04","kind":"valid","source":[39024,13],"line":"1 sdt kas kas","names":["kas kas"],"required":[["kas kas"]],"stock":["kas kas"]},
+    {"id":"V05","kind":"valid","source":[65173,5],"line":"1 buah lemon","names":["lemon"],"required":[["lemon"]],"stock":["lemon"]},
+    {"id":"T01","kind":"typo","source":"constructed","line":"cabai rawit","names":["cabai rawit"],"required":[["cabai rawit"]],"stock":["cabai rawit"],"typo":"cabai rawwit","error":"insertion"},
+    {"id":"T02","kind":"typo","source":"constructed","line":"minyak wijen","names":["minyak wijen"],"required":[["minyak wijen"]],"stock":["minyak wijen"],"typo":"minyakwijen","error":"missing_space"},
+    {"id":"T03","kind":"typo","source":"constructed","line":"margarin","names":["margarin"],"required":[["margarin"]],"stock":["margarin"],"typo":"margairn","error":"transposition"},
+    {"id":"T04","kind":"typo","source":"constructed","line":"bawang putih","names":["bawang putih"],"required":[["bawang putih"]],"stock":["bawang putih"],"typo":"bawangg puti","error":"two_errors"},
+    {"id":"T05","kind":"typo","source":"constructed","line":"seledri","names":["seledri"],"required":[["seledri"]],"stock":["seledri"],"typo":"seledrih","error":"insertion"}
+  ]
+}

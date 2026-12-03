@@ -1,0 +1,9 @@
+rubric_variant,split,model_order_nDCG@10,same_order_as_reference,SisaRasa Hybrid_minus_Set-Overlap
+loose_minus_0.10,dev,Set-Overlap > SisaRasa Hybrid > TF-IDF Cosine > BM25,True,-0.0143
+loose_minus_0.10,test,Set-Overlap > SisaRasa Hybrid > TF-IDF Cosine > BM25,True,-0.0225
+proxy_v3,dev,Set-Overlap > SisaRasa Hybrid > TF-IDF Cosine > BM25,True,-0.0235
+proxy_v3,test,Set-Overlap > SisaRasa Hybrid > TF-IDF Cosine > BM25,True,-0.0493
+strict_plus_0.10,dev,Set-Overlap > SisaRasa Hybrid > TF-IDF Cosine > BM25,True,-0.0508
+strict_plus_0.10,test,Set-Overlap > SisaRasa Hybrid > TF-IDF Cosine > BM25,True,-0.0935
+without_protein_rule,dev,Set-Overlap > SisaRasa Hybrid > TF-IDF Cosine > BM25,True,-0.0497
+without_protein_rule,test,Set-Overlap > SisaRasa Hybrid > TF-IDF Cosine > BM25,True,-0.0542

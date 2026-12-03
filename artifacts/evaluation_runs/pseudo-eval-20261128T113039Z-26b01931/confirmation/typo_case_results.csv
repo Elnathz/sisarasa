@@ -1,0 +1,41 @@
+case_id,kind,query_text,expected_ingredient,target_available,has_suggestion,candidate_count,candidates,candidate_offered,oracle_choices,oracle_selection_applied,resolved_before,resolved_after,normalized_before,normalized_after
+CT01,deletion,sas sambal,saus sambal,True,True,1,"[""saus sambal""]",True,"{""sas sambal"": ""saus sambal""}",True,sas sambal,saus sambal,False,True
+CT02,deletion,cum,cumi,True,True,1,"[""cumi""]",True,"{""cum"": ""cumi""}",True,cum,cumi,False,True
+CT03,deletion,bihu,bihun,True,True,1,"[""bihun""]",True,"{""bihu"": ""bihun""}",True,bihu,bihun,False,True
+CT04,deletion,caba,cabai,True,True,4,"[""cabai"", ""cabai hijau"", ""cabai merah"", ""cabai rawit""]",True,"{""caba"": ""cabai""}",True,caba,cabai,False,True
+CT05,deletion,toat,tomat,True,True,1,"[""tomat""]",True,"{""toat"": ""tomat""}",True,toat,tomat,False,True
+CT06,deletion,puih telur,putih telur,True,True,1,"[""putih telur""]",True,"{""puih telur"": ""putih telur""}",True,puih telur,putih telur,False,True
+CT07,deletion,kecap inggri,kecap inggris,True,True,1,"[""kecap inggris""]",True,"{""kecap inggri"": ""kecap inggris""}",True,kecap inggri,kecap inggris,False,True
+CT08,deletion,baam,bayam,True,True,1,"[""bayam""]",True,"{""baam"": ""bayam""}",True,baam,bayam,False,True
+CT09,deletion,mntega,mentega,True,True,1,"[""mentega""]",True,"{""mntega"": ""mentega""}",True,mntega,mentega,False,True
+CT10,deletion,tepun roti,tepung roti,True,True,1,"[""tepung roti""]",True,"{""tepun roti"": ""tepung roti""}",True,tepun roti,tepung roti,False,True
+CT11,substitution,saus sjmbal,saus sambal,True,True,1,"[""saus sambal""]",True,"{""saus sjmbal"": ""saus sambal""}",True,saus sjmbal,saus sambal,False,True
+CT12,substitution,kuning tilur,kuning telur,True,True,1,"[""kuning telur""]",True,"{""kuning tilur"": ""kuning telur""}",True,kuning tilur,kuning telur,False,True
+CT13,substitution,tkmpe,tempe,True,True,1,"[""tempe""]",True,"{""tkmpe"": ""tempe""}",True,tkmpe,tempe,False,True
+CT14,substitution,kangkudg,kangkung,True,True,1,"[""kangkung""]",True,"{""kangkudg"": ""kangkung""}",True,kangkudg,kangkung,False,True
+CT15,substitution,kemzang kol,kembang kol,True,True,1,"[""kembang kol""]",True,"{""kemzang kol"": ""kembang kol""}",True,kemzang kol,kembang kol,False,True
+CT16,substitution,jintak,jintan,True,True,1,"[""jintan""]",True,"{""jintak"": ""jintan""}",True,jintak,jintan,False,True
+CT17,substitution,daging sayi,daging sapi,True,True,2,"[""daging sapi"", ""daging sapi has dalam""]",True,"{""daging sayi"": ""daging sapi""}",True,daging sayi,daging sapi,False,True
+CT18,substitution,gula kelapj,gula kelapa,True,True,1,"[""gula kelapa""]",True,"{""gula kelapj"": ""gula kelapa""}",True,gula kelapj,gula kelapa,False,True
+CT19,substitution,bawang petih,bawang putih,True,True,1,"[""bawang putih""]",True,"{""bawang petih"": ""bawang putih""}",True,bawang petih,bawang putih,False,True
+CT20,substitution,sauo,saus,True,True,3,"[""saus"", ""saus sambal"", ""saus tiram""]",True,"{""sauo"": ""saus""}",True,sauo,saus,False,True
+CT21,transposition,cabai hiaju,cabai hijau,True,True,1,"[""cabai hijau""]",True,"{""cabai hiaju"": ""cabai hijau""}",True,cabai hiaju,cabai hijau,False,True
+CT22,transposition,kangkugn,kangkung,True,True,1,"[""kangkung""]",True,"{""kangkugn"": ""kangkung""}",True,kangkugn,kangkung,False,True
+CT23,transposition,bawang bobmai,bawang bombai,True,True,1,"[""bawang bombai""]",True,"{""bawang bobmai"": ""bawang bombai""}",True,bawang bobmai,bawang bombai,False,True
+CT24,transposition,minyak ziatun,minyak zaitun,True,True,1,"[""minyak zaitun""]",True,"{""minyak ziatun"": ""minyak zaitun""}",True,minyak ziatun,minyak zaitun,False,True
+CT25,transposition,kecap igngris,kecap inggris,True,True,1,"[""kecap inggris""]",True,"{""kecap igngris"": ""kecap inggris""}",True,kecap igngris,kecap inggris,False,True
+CT26,transposition,teupng bumbu,tepung bumbu,True,True,1,"[""tepung bumbu""]",True,"{""teupng bumbu"": ""tepung bumbu""}",True,teupng bumbu,tepung bumbu,False,True
+CT27,transposition,cabia rawit,cabai rawit,True,True,1,"[""cabai rawit""]",True,"{""cabia rawit"": ""cabai rawit""}",True,cabia rawit,cabai rawit,False,True
+CT28,transposition,suas,saus,True,True,3,"[""saus"", ""saus sambal"", ""saus tiram""]",True,"{""suas"": ""saus""}",True,suas,saus,False,True
+CT29,transposition,toamt,tomat,True,True,1,"[""tomat""]",True,"{""toamt"": ""tomat""}",True,toamt,tomat,False,True
+CT30,transposition,udnag,udang,True,True,1,"[""udang""]",True,"{""udnag"": ""udang""}",True,udnag,udang,False,True
+CT31,valid,bawang bombai,bawang bombai,True,False,0,[],False,{},False,bawang bombai,bawang bombai,True,True
+CT32,valid,bawang putih,bawang putih,True,False,0,[],False,{},False,bawang putih,bawang putih,True,True
+CT33,valid,bayam,bayam,True,False,0,[],False,{},False,bayam,bayam,True,True
+CT34,valid,cabai hijau,cabai hijau,True,False,0,[],False,{},False,cabai hijau,cabai hijau,True,True
+CT35,valid,cabai rawit,cabai rawit,True,False,0,[],False,{},False,cabai rawit,cabai rawit,True,True
+CT36,valid,cumi,cumi,True,False,0,[],False,{},False,cumi,cumi,True,True
+CT37,valid,kangkung,kangkung,True,False,0,[],False,{},False,kangkung,kangkung,True,True
+CT38,valid,kuning telur,kuning telur,True,False,0,[],False,{},False,kuning telur,kuning telur,True,True
+CT39,valid,putih telur,putih telur,True,False,0,[],False,{},False,putih telur,putih telur,True,True
+CT40,valid,udang,udang,True,False,0,[],False,{},False,udang,udang,True,True

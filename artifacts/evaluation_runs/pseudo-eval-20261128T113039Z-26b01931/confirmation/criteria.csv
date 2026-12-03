@@ -1,0 +1,8 @@
+rq,comparison,metric,value,wins,ties,losses,ci_low,ci_high,rule,passed
+RQ1,SisaRasa Hybrid vs Set-Overlap,nDCG@10,-0.01602634614183139,5.0,23.0,20.0,-0.03580887024673666,0.004983955162002392,mean_delta >= 0.02 and wins > losses,False
+RQ1,SisaRasa Hybrid vs TF-IDF Cosine,nDCG@10,0.28989520195363006,45.0,2.0,1.0,0.2246311807946974,0.3594032067930313,mean_delta >= 0.02 and wins > losses,True
+RQ1,SisaRasa Hybrid vs BM25,nDCG@10,0.35162428611459867,46.0,2.0,0.0,0.29830911705044844,0.4053490012452276,mean_delta >= 0.02 and wins > losses,True
+RQ2,full vs without_protein,nDCG@10,0.007436937367084245,5.0,43.0,0.0,0.0016558656884159046,0.014764844440869567,mean_delta > 0.0 and wins > losses,True
+RQ2,full vs without_missing_penalty,nDCG@10,0.03965441040098596,24.0,24.0,0.0,0.021029775294233697,0.062488771455774014,mean_delta > 0.0 and wins > losses,True
+RQ3,candidate_offer_recall,rate,1.0,30.0,,0.0,,,rate >= 0.8,True
+RQ3,false_suggestion_valid,count,0.0,,,,,,count <= 0 of 10,True

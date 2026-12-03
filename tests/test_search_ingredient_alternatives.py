@@ -138,11 +138,90 @@ class SearchIngredientAlternativesTest(unittest.TestCase):
         self.assertEqual(result["Missing Core"], "-")
         self.assertIn("tidak ada bahan inti wajib", printed)
 
+    def test_bracketed_optional_notes_keep_internal_separators_out_of_ingredients(self):
+        for note in (
+            "keju [opsional untuk taburan dan aroma]",
+            "keju [OPTIONAL untuk taburan + aroma atau tekstur]",
+            "keju [bisa diskip kalau ingin aroma dan rasa ringan]",
+            "keju [opsional untuk taburan dan simpan di plastik]",
+            "keju [opsional jika suka\ndan ingin aroma]",
+        ):
+            with self.subTest(note=note):
+                raw = ["pisang", f"{note} dan telur"]
+                entities = self.parser.extract_ingredients_from_recipe(raw)
+                self.assertEqual(entities["ingredients_all_set"], {"pisang", "keju", "telur"})
+                result, _ = self.search(raw, "pisang")
+                self.assertEqual(result["Match%"], 50.0)
+                self.assertEqual(result["Missing Core"], "telur")
+                result, _ = self.search(raw, "pisang, telur")
+                self.assertEqual(result["Match%"], 100.0)
+                self.assertEqual(result["Missing Core"], "-")
+
+        result, _ = self.search(["pisang", "mentega [atau margarin]"], "pisang, margarin")
+        self.assertEqual(result["Match%"], 100.0)
+
     def test_coverage_label_explains_that_quantities_were_not_checked(self):
         result, printed = self.search(["200 g pisang"], "10 g pisang")
         self.assertEqual(result["Match%"], 100.0)
         self.assertIn("Kecocokan nama bahan inti", printed)
         self.assertIn("Takaran belum diperiksa", printed)
+
+    def test_alternative_instructions_units_and_aliases(self):
+        cases = (
+            ("cabai keriting atau sesuaikan dengan selera", "pisang", 50.0, "cabai keriting"),
+            ("sawi hijau atau bisa pakai pokcoy", "pisang, pakcoy", 100.0, "-"),
+            ("1 blok bumbu kari atau bumbu instan kari", "pisang, bumbu kari", 100.0, "-"),
+            ("butter atau mentega", "pisang", 50.0, "mentega"),
+            ("cokelat blok atau margarin", "pisang", 50.0, "cokelat blok atau margarin"),
+        )
+        for line, query, coverage, missing in cases:
+            with self.subTest(line=line):
+                result, _ = self.search(["pisang", line], query)
+                self.assertEqual(result["Missing Core"], missing)
+                self.assertEqual(result["Match%"], coverage)
+
+    def test_optional_marker_after_hash_is_excluded_from_coverage(self):
+        raw = ["pisang", "lengkuas (#optional)", "daun salam [# opsional untuk rasa dan aroma]",
+               "keju (#opsional untuk taburan dan simpan di plastik)", "lidi (#optional)"]
+        self.assertEqual(self.parser.extract_ingredients_from_recipe(raw)["ingredients_all_set"],
+                         {"pisang", "lengkuas", "daun salam", "keju"})
+        result, _ = self.search(raw, "pisang")
+        self.assertEqual(result["Missing Core"], "-")
+        self.assertEqual(result["Match%"], 100.0)
+
+    def test_full_names_and_controlled_aliases(self):
+        for line, name in (
+            ("1 sdm saos bulgogi", "saus bulgogi"),
+            ("1 sdm saori saos tiram", "saus tiram"),
+            ("daging sapi has dalam", "daging sapi has dalam"),
+            ("sapi has dalam", "daging sapi has dalam"),
+            ("babi has dalam", "babi has dalam"),
+            ("peanut butter", "peanut butter"),
+            ("1 sdt kas kas", "kas kas"),
+            ("tomat tomat", "tomat"),
+            ("1 siung bawang bombay", "bawang bombai"),
+            ("bawang bombai", "bawang bombai"),
+        ):
+            with self.subTest(line=line):
+                self.assertEqual(self.parser.extract_ingredients_from_recipe([line])["ingredients_all_set"], {name})
+                self.assertEqual(self.parser.parse_query(name)["ingredients_all_set"], {name})
+
+    def test_missing_space_correction_is_available_only_after_selection(self):
+        cases = (("minyakwijen", "minyak wijen"), ("bawangmerah", "bawang merah"))
+        for typo, target in cases:
+            with self.subTest(typo=typo):
+                raw = ["pisang", target]
+                query = f"pisang, {typo}"
+                before, _ = self.search_frame(raw, query)
+                offered = next((item["candidates"] for item in before.attrs["suggestions"]
+                                if item["original"] == typo), [])
+                self.assertIn(target, offered[:3])
+                self.assertEqual(before.attrs["resolved_query"], query)
+                self.assertEqual(before.iloc[0]["Match%"], 50.0)
+                after, _ = self.search_frame(raw, query, ingredient_choices={typo: target})
+                self.assertEqual(after.iloc[0]["Match%"], 100.0)
+                absent, _ = self.search_frame(["pisang"], query)
+                self.assertEqual(absent.attrs["suggestions"], [])
 
     def test_typo_choice_matches_the_clean_ingredient_query(self):
         for typo, target in (("dagng sapi", "daging sapi"), ("daun slaam", "daun salam")):

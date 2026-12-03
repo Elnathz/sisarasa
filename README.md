@@ -85,13 +85,32 @@ Riset berada di [notebooks/sisarasa_v4.ipynb](notebooks/sisarasa_v4.ipynb). Note
 
 Evaluasi memakai pseudo-qrels berdasarkan irisan bahan (`proxy_v3`), pemulihan resep sumber, ablation, sensitivitas rubric, bootstrap, dan uji ejaan. [Set konfirmasi historis](artifacts/evaluation_runs/pseudo-eval-20261107T142228Z-7b205ef7/confirmation/protocol.json) memakai protokol yang dibekukan sebelum data konfirmasi dibuat.
 
-Run All terbaru memakai 68.745 resep dan protokol regresi parser eksploratif. [Metadata run](artifacts/evaluation_runs/pseudo-eval-20261128T055651Z-7b205ef7/metadata.json)
+Run All terbaru memakai 68.745 resep dan protokol regresi parser eksploratif (`sisarasa_v4_normalization_8`, `sisarasa_v4_suggestions_6`, commit input `a2dd02de`). [Metadata run](artifacts/evaluation_runs/pseudo-eval-20261128T113039Z-26b01931/metadata.json)
+
+### Hasil eksperimen
+
+Run `sisarasa_v4_research_2` selesai pada korpus **68.745 resep**. Evaluasi awal pada 48 query konfirmasi mencatat nDCG@10 **0,9430** untuk Set-Overlap dan **0,9209** untuk Hybrid. [Hasil run awal](artifacts/evaluation_runs/pseudo-eval-20261107T142228Z-7b205ef7/confirmation/overall_results.json)
+
+Ablation 2×2 berikut memakai ulang 48 query dan label `proxy_v3` dari run awal. Keempat kondisi memakai kumpulan kandidat dan aturan skor seri yang sama. Judul diaktifkan atau dinonaktifkan pada TF-IDF, termasuk saat Hybrid memakai skor TF-IDF. Set-Overlap memakai bahan inti di semua kondisi.
+
+| Model | Semua bahan + judul | Semua bahan tanpa judul | Bahan inti + judul | Bahan inti tanpa judul |
+|---|---:|---:|---:|---:|
+| Set-Overlap | **0,9378** | **0,9378** | **0,9378** | **0,9378** |
+| SisaRasa Hybrid | 0,9209 | 0,9227 | 0,9185 | 0,9196 |
+| TF-IDF Cosine | 0,6258 | 0,6904 | 0,6467 | 0,7196 |
+| BM25 | 0,5544 | 0,5544 | 0,6753 | 0,6753 |
+
+Angka di tabel adalah rata-rata nDCG@10. Penghapusan kanal judul menaikkan TF-IDF sebesar 0,0645 pada semua bahan dan 0,0729 pada bahan inti. BM25 naik 0,1209 saat memakai bahan inti. Set-Overlap memimpin secara rata-rata. Pada kondisi terbaik Hybrid, selisih Hybrid dikurangi Set-Overlap adalah −0,0151 dengan interval bootstrap 95% sekitar −0,0349 hingga +0,0055. Set-Overlap dipakai sebagai pilihan sementara untuk demo. [Hasil 2×2](artifacts/evaluation_runs/controlled-ranking-20261127T102054744117Z-da04a40a/overall_results.json) · [Perbandingan berpasangan](artifacts/evaluation_runs/controlled-ranking-20261127T102054744117Z-da04a40a/paired_comparisons.json) · [Commit pra-run](https://github.com/Elnathz/sisarasa/commit/da04a40) · [Commit hasil](https://github.com/Elnathz/sisarasa/commit/baab853)
+
+Pilot parser memakai kasus sintetis dan kosakata simulasi. Parser cocok dengan label harapan pada **12/12** baris resep. Kandidat benar masuk tiga besar pada **10/12** typo dengan target tersedia. Input `daun slaam` terlewat karena `daun salam` belum ada di kamus kandidat. Input `ta` terlewat karena batas panjang minimum. Lima kontrol input valid berasal dari kamus parser. [Ringkasan pilot](artifacts/evaluation_runs/parser-typo-pilot-20261125T080904479536Z-e2240235/summary.json) · [Hasil per kasus](artifacts/evaluation_runs/parser-typo-pilot-20261125T080904479536Z-e2240235/cases.json)
+
+Audit lanjutan terhadap parser terbaru (`sisarasa_v4_normalization_8`, `sisarasa_v4_suggestions_6`) lulus pada **20/20** kasus audit eksploratif (`alternative`, `optional`, `typo`, `valid`). Pada holdout eksploratif tanpa tinjauan manusia, parser lulus **5/5** untuk `alternative`, `optional`, dan `typo`, serta **4/5** `names_exact` untuk `valid` tanpa saran keliru (1 selisih granularitas pada `cabe merah keriting` yang dinormalisasi menjadi `cabai merah`). Pada run regresi parser eksploratif terbaru (`pseudo-eval-20261128T113039Z-26b01931`), nDCG@10 Set-Overlap tercatat **0,9379** dibanding Hybrid **0,9219**, sedangkan kandidat typo ditawarkan pada **30/30** kasus tanpa saran keliru pada input valid. [Audit parser](artifacts/evaluation_runs/parser-manual-audit-20261128T112457721480Z-a2dd02de/summary.json) · [Holdout parser](artifacts/evaluation_runs/parser-manual-audit-20261128T112457694945Z-a2dd02de/summary.json) · [Hasil regresi](artifacts/evaluation_runs/pseudo-eval-20261128T113039Z-26b01931/confirmation/overall_results.json)
 
 ### Batasan
 
 - Relevansi dinilai oleh rubric otomatis berbasis irisan bahan, bukan oleh manusia. Rubric dan Hybrid berbagi sinyal yang sama.
 - Query evaluasi dibangkitkan dari korpus dan tidak mewakili semua kosakata pengguna.
-- Split dev, test, dan run regresi parser bersifat eksploratif.
+- Split dev dan test sudah diperiksa saat analisis, sehingga bersifat eksploratif. Ablation 2×2 juga bersifat retrospektif karena memakai ulang set konfirmasi.
 - `Match%` menilai kecocokan nama kebutuhan bahan inti wajib. Satu pilihan memenuhi kebutuhan bertanda `atau`. Bahan opsional tidak masuk daftar belanja. Takaran belum diperiksa.
 - Kepuasan pengguna, pengurangan limbah makanan, gizi, dan alergi tidak diukur.
 
@@ -132,7 +151,7 @@ Efek samping: Cell 1 memasang paket yang belum ada, notebook membaca `.env`, dap
 Contoh setelah seluruh sel selesai:
 
 ```python
-search_sisarasa("ayam, bawang putih, kecap manis", top_k=5, model_name="hybrid")
+search_sisarasa("ayam, bawang putih, kecap manis", top_k=5, model_name="setoverlap")
 PARSER.suggest_query("minyk, thu, susi")
 ```
 
@@ -145,9 +164,11 @@ Aplikasi web ada di branch `deployment`. Perubahan riset di `main` tidak otomati
 ```text
 sisarasa/
 ├── notebooks/           # sisarasa_v4.ipynb (utama) dan versi sebelumnya
+├── scripts/             # Runner evaluasi terkontrol dan audit parser
+├── tests/               # Unit test regresi parser, pencarian, replay, dan provenance
 ├── artifacts/           # Hasil benchmark lama dan evaluation_runs/
 ├── data/raw/            # Data mentah lokal, tidak di-commit
-├── documents/           # Catatan audit dan perbaikan
+├── documents/           # Protokol evaluasi, fixture audit, dan catatan perbaikan
 ├── Paper/               # Ekspor pencarian literatur (Elicit, Consensus)
 ├── Template_Ide_Produk_dan_Rancangan_Penelitian.pdf
 └── .env.example
