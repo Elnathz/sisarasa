@@ -1,0 +1,13 @@
+query_id,query_text,reference_ingredient_count,ingredient_compatible_documents,target_doc_id
+KI001,"ketumbar, mentega, telur",3,10,SR_004797
+KI002,"bawang merah, cabai rawit, minyak wijen",3,196,SR_007935
+KI005,"bawang merah, bawang putih, cabai merah",3,13092,SR_034506
+KI012,"ayam, bawang merah, kunyit",3,1330,SR_039067
+KI013,"air asam jawa, bawang merah, cabai hijau",3,142,SR_041261
+KI017,"bawang merah, daging sapi, wortel",3,480,SR_021268
+KI018,"bawang merah, bawang putih, kunyit",3,9001,SR_046261
+KI028,"bawang merah, kunyit, tomat",3,2795,SR_046045
+KI038,"bawang merah, cabai rawit, kentang",3,426,SR_002194
+KI041,"ayam, daun bawang, telur",3,614,SR_034645
+KI047,"cabai merah, kunyit, santan",3,1234,SR_033455
+KI048,"bawang putih, daun bawang, labu siam",3,109,SR_026901

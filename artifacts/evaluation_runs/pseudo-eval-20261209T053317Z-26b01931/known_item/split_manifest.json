@@ -1,0 +1,338 @@
+[
+  {
+    "family_id": "[\"ketumbar\",\"mentega\",\"telur\"]",
+    "query_id": "KI001",
+    "scenario": "known_item",
+    "split": "test",
+    "target_doc_id": "SR_004797"
+  },
+  {
+    "family_id": "[\"bawang merah\",\"cabai rawit\",\"minyak wijen\"]",
+    "query_id": "KI002",
+    "scenario": "known_item",
+    "split": "test",
+    "target_doc_id": "SR_007935"
+  },
+  {
+    "family_id": "[\"bawang merah\",\"kemiri\",\"santan\"]",
+    "query_id": "KI003",
+    "scenario": "known_item",
+    "split": "dev",
+    "target_doc_id": "SR_046344"
+  },
+  {
+    "family_id": "[\"bawang merah\",\"ketumbar\",\"kunyit\"]",
+    "query_id": "KI004",
+    "scenario": "known_item",
+    "split": "dev",
+    "target_doc_id": "SR_037275"
+  },
+  {
+    "family_id": "[\"bawang merah\",\"bawang putih\",\"cabai merah\"]",
+    "query_id": "KI005",
+    "scenario": "known_item",
+    "split": "test",
+    "target_doc_id": "SR_034506"
+  },
+  {
+    "family_id": "[\"bawang bombai\",\"daun bawang\",\"tomat\"]",
+    "query_id": "KI006",
+    "scenario": "known_item",
+    "split": "dev",
+    "target_doc_id": "SR_039226"
+  },
+  {
+    "family_id": "[\"cabai merah\",\"kecap inggris\",\"tahu\"]",
+    "query_id": "KI007",
+    "scenario": "known_item",
+    "split": "dev",
+    "target_doc_id": "SR_033660"
+  },
+  {
+    "family_id": "[\"bawang merah\",\"cabai merah\",\"gula merah\"]",
+    "query_id": "KI008",
+    "scenario": "known_item",
+    "split": "dev",
+    "target_doc_id": "SR_058831"
+  },
+  {
+    "family_id": "[\"ayam\",\"bawang goreng\",\"bawang putih\"]",
+    "query_id": "KI009",
+    "scenario": "known_item",
+    "split": "dev",
+    "target_doc_id": "SR_047834"
+  },
+  {
+    "family_id": "[\"ayam\",\"bawang putih\"]",
+    "query_id": "KI010",
+    "scenario": "known_item",
+    "split": "dev",
+    "target_doc_id": "SR_039995"
+  },
+  {
+    "family_id": "[\"bawang merah\",\"cabai rawit\",\"daun jeruk\"]",
+    "query_id": "KI011",
+    "scenario": "known_item",
+    "split": "dev",
+    "target_doc_id": "SR_004482"
+  },
+  {
+    "family_id": "[\"ayam\",\"bawang merah\",\"kunyit\"]",
+    "query_id": "KI012",
+    "scenario": "known_item",
+    "split": "test",
+    "target_doc_id": "SR_039067"
+  },
+  {
+    "family_id": "[\"air asam jawa\",\"bawang merah\",\"cabai hijau\"]",
+    "query_id": "KI013",
+    "scenario": "known_item",
+    "split": "test",
+    "target_doc_id": "SR_041261"
+  },
+  {
+    "family_id": "[\"bawang putih\",\"cabai merah\",\"cabai rawit\"]",
+    "query_id": "KI014",
+    "scenario": "known_item",
+    "split": "dev",
+    "target_doc_id": "SR_034817"
+  },
+  {
+    "family_id": "[\"bawang putih\",\"ketumbar\",\"lengkuas\"]",
+    "query_id": "KI015",
+    "scenario": "known_item",
+    "split": "dev",
+    "target_doc_id": "SR_026353"
+  },
+  {
+    "family_id": "[\"kecap asin\",\"saus tiram\",\"tepung maizena\"]",
+    "query_id": "KI016",
+    "scenario": "known_item",
+    "split": "dev",
+    "target_doc_id": "SR_015879"
+  },
+  {
+    "family_id": "[\"bawang merah\",\"daging sapi\",\"wortel\"]",
+    "query_id": "KI017",
+    "scenario": "known_item",
+    "split": "test",
+    "target_doc_id": "SR_021268"
+  },
+  {
+    "family_id": "[\"bawang merah\",\"bawang putih\",\"kunyit\"]",
+    "query_id": "KI018",
+    "scenario": "known_item",
+    "split": "test",
+    "target_doc_id": "SR_046261"
+  },
+  {
+    "family_id": "[\"bawang putih\",\"cabai merah\",\"tomat\"]",
+    "query_id": "KI019",
+    "scenario": "known_item",
+    "split": "dev",
+    "target_doc_id": "SR_021805"
+  },
+  {
+    "family_id": "[\"kemiri\",\"margarin\",\"serai\"]",
+    "query_id": "KI020",
+    "scenario": "known_item",
+    "split": "dev",
+    "target_doc_id": "SR_045594"
+  },
+  {
+    "family_id": "[\"cabai hijau\",\"ikan\",\"margarin\"]",
+    "query_id": "KI021",
+    "scenario": "known_item",
+    "split": "dev",
+    "target_doc_id": "SR_023544"
+  },
+  {
+    "family_id": "[\"bawang merah\",\"bawang putih\",\"daging kambing\"]",
+    "query_id": "KI022",
+    "scenario": "known_item",
+    "split": "dev",
+    "target_doc_id": "SR_005129"
+  },
+  {
+    "family_id": "[\"bawang merah\",\"cabai merah\",\"kecap asin\"]",
+    "query_id": "KI023",
+    "scenario": "known_item",
+    "split": "dev",
+    "target_doc_id": "SR_062941"
+  },
+  {
+    "family_id": "[\"cabai merah\",\"kemiri\",\"telur\"]",
+    "query_id": "KI024",
+    "scenario": "known_item",
+    "split": "dev",
+    "target_doc_id": "SR_009692"
+  },
+  {
+    "family_id": "[\"telur\",\"tepung terigu\"]",
+    "query_id": "KI025",
+    "scenario": "known_item",
+    "split": "dev",
+    "target_doc_id": "SR_017061"
+  },
+  {
+    "family_id": "[\"bawang merah\",\"cabai rawit\",\"serai\"]",
+    "query_id": "KI026",
+    "scenario": "known_item",
+    "split": "dev",
+    "target_doc_id": "SR_045201"
+  },
+  {
+    "family_id": "[\"buncis\",\"cabai merah\",\"kecap manis\"]",
+    "query_id": "KI027",
+    "scenario": "known_item",
+    "split": "dev",
+    "target_doc_id": "SR_043731"
+  },
+  {
+    "family_id": "[\"bawang merah\",\"kunyit\",\"tomat\"]",
+    "query_id": "KI028",
+    "scenario": "known_item",
+    "split": "test",
+    "target_doc_id": "SR_046045"
+  },
+  {
+    "family_id": "[\"bawang putih\",\"daun bawang\",\"daun jeruk\"]",
+    "query_id": "KI029",
+    "scenario": "known_item",
+    "split": "dev",
+    "target_doc_id": "SR_005836"
+  },
+  {
+    "family_id": "[\"bawang goreng\",\"bawang merah\",\"tomat\"]",
+    "query_id": "KI030",
+    "scenario": "known_item",
+    "split": "dev",
+    "target_doc_id": "SR_035285"
+  },
+  {
+    "family_id": "[\"bawang bombai\",\"bawang putih\",\"bunga lawang\"]",
+    "query_id": "KI031",
+    "scenario": "known_item",
+    "split": "dev",
+    "target_doc_id": "SR_045129"
+  },
+  {
+    "family_id": "[\"bawang putih\",\"cabai rawit\",\"telur\"]",
+    "query_id": "KI032",
+    "scenario": "known_item",
+    "split": "dev",
+    "target_doc_id": "SR_058306"
+  },
+  {
+    "family_id": "[\"ayam\",\"saus sambal\",\"tepung maizena\"]",
+    "query_id": "KI033",
+    "scenario": "known_item",
+    "split": "dev",
+    "target_doc_id": "SR_018673"
+  },
+  {
+    "family_id": "[\"kecap manis\",\"saus tiram\",\"tomat\"]",
+    "query_id": "KI034",
+    "scenario": "known_item",
+    "split": "dev",
+    "target_doc_id": "SR_020226"
+  },
+  {
+    "family_id": "[\"cabai merah\",\"daun bawang\",\"terasi\"]",
+    "query_id": "KI035",
+    "scenario": "known_item",
+    "split": "dev",
+    "target_doc_id": "SR_012910"
+  },
+  {
+    "family_id": "[\"daun jeruk\",\"jintan\",\"kecap manis\"]",
+    "query_id": "KI036",
+    "scenario": "known_item",
+    "split": "dev",
+    "target_doc_id": "SR_050931"
+  },
+  {
+    "family_id": "[\"bawang merah\",\"bawang putih\",\"minyak zaitun\"]",
+    "query_id": "KI037",
+    "scenario": "known_item",
+    "split": "dev",
+    "target_doc_id": "SR_033943"
+  },
+  {
+    "family_id": "[\"bawang merah\",\"cabai rawit\",\"kentang\"]",
+    "query_id": "KI038",
+    "scenario": "known_item",
+    "split": "test",
+    "target_doc_id": "SR_002194"
+  },
+  {
+    "family_id": "[\"bawang merah\",\"cabai rawit\",\"ketumbar\"]",
+    "query_id": "KI039",
+    "scenario": "known_item",
+    "split": "dev",
+    "target_doc_id": "SR_034907"
+  },
+  {
+    "family_id": "[\"bawang putih\",\"jagung\",\"udang\"]",
+    "query_id": "KI040",
+    "scenario": "known_item",
+    "split": "dev",
+    "target_doc_id": "SR_014077"
+  },
+  {
+    "family_id": "[\"ayam\",\"daun bawang\",\"telur\"]",
+    "query_id": "KI041",
+    "scenario": "known_item",
+    "split": "test",
+    "target_doc_id": "SR_034645"
+  },
+  {
+    "family_id": "[\"bawang putih\",\"putih telur\",\"telur\"]",
+    "query_id": "KI042",
+    "scenario": "known_item",
+    "split": "dev",
+    "target_doc_id": "SR_000916"
+  },
+  {
+    "family_id": "[\"bawang merah\",\"kecap manis\",\"santan\"]",
+    "query_id": "KI043",
+    "scenario": "known_item",
+    "split": "dev",
+    "target_doc_id": "SR_058409"
+  },
+  {
+    "family_id": "[\"bawang goreng\",\"bawang putih\",\"serai\"]",
+    "query_id": "KI044",
+    "scenario": "known_item",
+    "split": "dev",
+    "target_doc_id": "SR_060020"
+  },
+  {
+    "family_id": "[\"bawang merah\",\"bawang putih\",\"mentega\"]",
+    "query_id": "KI045",
+    "scenario": "known_item",
+    "split": "dev",
+    "target_doc_id": "SR_046907"
+  },
+  {
+    "family_id": "[\"bawang putih\",\"cabai merah\"]",
+    "query_id": "KI046",
+    "scenario": "known_item",
+    "split": "dev",
+    "target_doc_id": "SR_016451"
+  },
+  {
+    "family_id": "[\"cabai merah\",\"kunyit\",\"santan\"]",
+    "query_id": "KI047",
+    "scenario": "known_item",
+    "split": "test",
+    "target_doc_id": "SR_033455"
+  },
+  {
+    "family_id": "[\"bawang putih\",\"daun bawang\",\"labu siam\"]",
+    "query_id": "KI048",
+    "scenario": "known_item",
+    "split": "test",
+    "target_doc_id": "SR_026901"
+  }
+]
