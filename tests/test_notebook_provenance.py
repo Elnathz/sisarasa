@@ -2,10 +2,14 @@
 
 import ast
 import json
+import os
 import subprocess
 import tempfile
 import unittest
+from contextlib import redirect_stdout
+from io import StringIO
 from pathlib import Path
+from types import SimpleNamespace
 
 
 NOTEBOOK = Path("notebooks/sisarasa_v4.ipynb")
@@ -13,18 +17,43 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class NotebookProvenanceTest(unittest.TestCase):
-    def test_checkpoint_accepts_output_changes_and_rejects_source_changes(self):
+    @classmethod
+    def setUpClass(cls):
         notebook = json.loads((ROOT / NOTEBOOK).read_bytes())
         cell = next(cell for cell in notebook["cells"] if cell["id"] == "037662b9")
         tree = ast.parse("".join(cell["source"]))
         definitions = [
             node for node in tree.body
-            if isinstance(node, ast.FunctionDef) and node.name == "notebook_input_commit"
+            if isinstance(node, (ast.ClassDef, ast.FunctionDef))
+            and node.name in {"EnvironmentConfig", "notebook_input_commit"}
         ]
-        self.assertEqual(len(definitions), 1, "missing notebook input checkpoint")
-        namespace = {"Path": Path, "json": json, "subprocess": subprocess}
-        exec(compile(ast.Module(definitions, []), str(NOTEBOOK), "exec"), namespace)
-        checkpoint = namespace["notebook_input_commit"]
+        cls.namespace = {
+            "Path": Path, "json": json, "subprocess": subprocess,
+            "os": SimpleNamespace(path=SimpleNamespace(exists=lambda _: False), environ={}),
+        }
+        exec(compile(ast.Module(definitions, []), str(NOTEBOOK), "exec"), cls.namespace)
+
+    def test_local_environment_uses_project_root_when_notebooks_has_artifacts(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory).resolve()
+            notebook_path = root / NOTEBOOK
+            (root / "artifacts").mkdir()
+            (notebook_path.parent / "artifacts").mkdir(parents=True)
+            notebook_path.touch()
+            original_cwd = Path.cwd()
+            try:
+                for cwd in (root, notebook_path.parent):
+                    with self.subTest(cwd=cwd), redirect_stdout(StringIO()):
+                        os.chdir(cwd)
+                        config = self.namespace["EnvironmentConfig"]()
+                        self.assertEqual(config.ROOT_DIR, root)
+                        self.assertEqual(config.ARTIFACT_DIR, root / "artifacts")
+                        self.assertEqual(config.LOCAL_RAW_DIR, root / "data" / "raw")
+            finally:
+                os.chdir(original_cwd)
+
+    def test_checkpoint_accepts_output_changes_and_rejects_source_changes(self):
+        checkpoint = self.namespace["notebook_input_commit"]
 
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
