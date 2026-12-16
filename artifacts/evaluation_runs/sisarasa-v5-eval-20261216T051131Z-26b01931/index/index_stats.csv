@@ -1,0 +1,7 @@
+Model,Index Time (s),Size (MiB),Size basis,Cache hit
+Set-Overlap,0.315,10.91,pickle estimate (includes referenced objects),
+TF-IDF Cosine,0.597,17.13,pickle estimate (includes referenced objects),
+BM25,0.46,13.31,pickle estimate (includes referenced objects),
+SisaRasa Hybrid V1,0.784,39.04,pickle estimate (includes referenced objects),
+BGE-M3 Dense,4.643,268.54,float32 embedding matrix only; excludes encoder,True
+SisaRasa Hybrid V2,0.001,0.0,shared V1 and BGE; no additional embedding index,

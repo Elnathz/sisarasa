@@ -1,0 +1,9 @@
+rubric_variant,split,model_order_nDCG@10,same_order_as_reference,SisaRasa Hybrid V1_minus_Set-Overlap,SisaRasa Hybrid V2_minus_SisaRasa Hybrid V1
+loose_minus_0.10,dev,Set-Overlap > SisaRasa Hybrid V2 > SisaRasa Hybrid V1 > TF-IDF Cosine > BM25 > BGE-M3 Dense,False,-0.0143,0.0032
+loose_minus_0.10,test,Set-Overlap > SisaRasa Hybrid V1 > SisaRasa Hybrid V2 > TF-IDF Cosine > BM25 > BGE-M3 Dense,False,-0.0225,-0.0048
+proxy_v3,dev,Set-Overlap > SisaRasa Hybrid V2 > SisaRasa Hybrid V1 > TF-IDF Cosine > BGE-M3 Dense > BM25,True,-0.0235,0.0056
+proxy_v3,test,Set-Overlap > SisaRasa Hybrid V1 > SisaRasa Hybrid V2 > TF-IDF Cosine > BGE-M3 Dense > BM25,True,-0.0493,-0.0107
+strict_plus_0.10,dev,Set-Overlap > SisaRasa Hybrid V2 > SisaRasa Hybrid V1 > TF-IDF Cosine > BM25 > BGE-M3 Dense,False,-0.0508,0.008
+strict_plus_0.10,test,Set-Overlap > SisaRasa Hybrid V2 > SisaRasa Hybrid V1 > TF-IDF Cosine > BGE-M3 Dense > BM25,False,-0.0935,0.0101
+without_protein_rule,dev,Set-Overlap > SisaRasa Hybrid V2 > SisaRasa Hybrid V1 > TF-IDF Cosine > BGE-M3 Dense > BM25,True,-0.0497,0.0057
+without_protein_rule,test,Set-Overlap > SisaRasa Hybrid V1 > SisaRasa Hybrid V2 > TF-IDF Cosine > BGE-M3 Dense > BM25,True,-0.0542,-0.0107

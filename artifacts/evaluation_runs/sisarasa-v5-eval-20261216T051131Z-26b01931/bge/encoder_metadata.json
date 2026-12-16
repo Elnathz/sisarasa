@@ -1,0 +1,21 @@
+{
+  "batch_size": 16,
+  "cache_hit": true,
+  "cache_key": "5f6ea83b97917e2511fb9adf1de64e40d40149c3abd401c0a8d6a6bab71f701b",
+  "cuda_version": "12.8",
+  "device": "cuda",
+  "dimension": 1024,
+  "document_count": 68745,
+  "embedding_bytes": 281579520,
+  "embedding_dtype": "float32",
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "max_seq_length": 256,
+  "model_dtype": "torch.float16",
+  "model_id": "BAAI/bge-m3",
+  "representation": "sorted canonical all-ingredient names; comma-separated; no title, no prompt",
+  "resolved_revision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "sentence_transformers_version": "6.3.0",
+  "torch_version": "2.11.0+cu128",
+  "transformers_version": "5.20.2",
+  "truncated_corpus_documents": 0
+}
