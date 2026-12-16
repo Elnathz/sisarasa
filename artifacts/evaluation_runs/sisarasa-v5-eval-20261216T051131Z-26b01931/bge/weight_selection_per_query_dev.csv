@@ -1,0 +1,217 @@
+query_id,family_id,split,w_semantic,nDCG@10
+AN01,"[""kecap asin"",""tomat""]",dev,0.0,1.0
+AN01,"[""kecap asin"",""tomat""]",dev,0.05,1.0
+AN01,"[""kecap asin"",""tomat""]",dev,0.1,0.9629661351876725
+AN01,"[""kecap asin"",""tomat""]",dev,0.2,0.9210170671588803
+AN01,"[""kecap asin"",""tomat""]",dev,0.3,0.7620935194930146
+AN01,"[""kecap asin"",""tomat""]",dev,0.5,0.6387676343140317
+AN02,"[""daun bawang"",""seledri"",""wortel""]",dev,0.0,0.5987758804263988
+AN02,"[""daun bawang"",""seledri"",""wortel""]",dev,0.05,0.5987758804263988
+AN02,"[""daun bawang"",""seledri"",""wortel""]",dev,0.1,0.5987758804263988
+AN02,"[""daun bawang"",""seledri"",""wortel""]",dev,0.2,0.530624174656419
+AN02,"[""daun bawang"",""seledri"",""wortel""]",dev,0.3,0.4672960058495105
+AN02,"[""daun bawang"",""seledri"",""wortel""]",dev,0.5,0.4087631802260573
+AN03,"[""cabai merah"",""telur""]",dev,0.0,1.0
+AN03,"[""cabai merah"",""telur""]",dev,0.05,1.0
+AN03,"[""cabai merah"",""telur""]",dev,0.1,1.0
+AN03,"[""cabai merah"",""telur""]",dev,0.2,1.0
+AN03,"[""cabai merah"",""telur""]",dev,0.3,0.943160019864434
+AN03,"[""cabai merah"",""telur""]",dev,0.5,0.8721944394688831
+AN04,"[""bawang bombai"",""bawang putih"",""saus tiram""]",dev,0.0,0.5987758804263988
+AN04,"[""bawang bombai"",""bawang putih"",""saus tiram""]",dev,0.05,0.5987758804263988
+AN04,"[""bawang bombai"",""bawang putih"",""saus tiram""]",dev,0.1,0.5987758804263988
+AN04,"[""bawang bombai"",""bawang putih"",""saus tiram""]",dev,0.2,0.5987758804263988
+AN04,"[""bawang bombai"",""bawang putih"",""saus tiram""]",dev,0.3,0.5987758804263988
+AN04,"[""bawang bombai"",""bawang putih"",""saus tiram""]",dev,0.5,0.62573840388878
+AN07,"[""bawang merah"",""bawang putih"",""telur""]",dev,0.0,1.0
+AN07,"[""bawang merah"",""bawang putih"",""telur""]",dev,0.05,1.0
+AN07,"[""bawang merah"",""bawang putih"",""telur""]",dev,0.1,1.0
+AN07,"[""bawang merah"",""bawang putih"",""telur""]",dev,0.2,1.0
+AN07,"[""bawang merah"",""bawang putih"",""telur""]",dev,0.3,1.0
+AN07,"[""bawang merah"",""bawang putih"",""telur""]",dev,0.5,1.0
+AN08,"[""telur"",""tempe"",""tepung roti""]",dev,0.0,0.9257857076266625
+AN08,"[""telur"",""tempe"",""tepung roti""]",dev,0.05,0.9257857076266625
+AN08,"[""telur"",""tempe"",""tepung roti""]",dev,0.1,0.9257857076266625
+AN08,"[""telur"",""tempe"",""tepung roti""]",dev,0.2,0.9257857076266625
+AN08,"[""telur"",""tempe"",""tepung roti""]",dev,0.3,0.9257857076266625
+AN08,"[""telur"",""tempe"",""tepung roti""]",dev,0.5,0.9224654597764764
+AN09,"[""cabai merah"",""telur""]",dev,0.0,1.0
+AN09,"[""cabai merah"",""telur""]",dev,0.05,1.0
+AN09,"[""cabai merah"",""telur""]",dev,0.1,1.0
+AN09,"[""cabai merah"",""telur""]",dev,0.2,1.0
+AN09,"[""cabai merah"",""telur""]",dev,0.3,0.943160019864434
+AN09,"[""cabai merah"",""telur""]",dev,0.5,0.8721944394688831
+AN10,"[""bawang merah"",""cabai merah"",""tahu""]",dev,0.0,0.6965714818975284
+AN10,"[""bawang merah"",""cabai merah"",""tahu""]",dev,0.05,0.6965714818975284
+AN10,"[""bawang merah"",""cabai merah"",""tahu""]",dev,0.1,0.6965714818975284
+AN10,"[""bawang merah"",""cabai merah"",""tahu""]",dev,0.2,0.6965714818975284
+AN10,"[""bawang merah"",""cabai merah"",""tahu""]",dev,0.3,0.7362464658614011
+AN10,"[""bawang merah"",""cabai merah"",""tahu""]",dev,0.5,0.7398147089956094
+AN12,"[""bawang bombai"",""kecap asin"",""minyak wijen""]",dev,0.0,0.5361320822411223
+AN12,"[""bawang bombai"",""kecap asin"",""minyak wijen""]",dev,0.05,0.5361320822411223
+AN12,"[""bawang bombai"",""kecap asin"",""minyak wijen""]",dev,0.1,0.50244796082429
+AN12,"[""bawang bombai"",""kecap asin"",""minyak wijen""]",dev,0.2,0.4300189159269134
+AN12,"[""bawang bombai"",""kecap asin"",""minyak wijen""]",dev,0.3,0.3646717538441134
+AN12,"[""bawang bombai"",""kecap asin"",""minyak wijen""]",dev,0.5,0.2607854606048863
+BN01,"[""bawang bombai"",""bawang merah"",""bawang putih"",""kecap manis"",""telur"",""tomat""]",dev,0.0,1.0
+BN01,"[""bawang bombai"",""bawang merah"",""bawang putih"",""kecap manis"",""telur"",""tomat""]",dev,0.05,1.0
+BN01,"[""bawang bombai"",""bawang merah"",""bawang putih"",""kecap manis"",""telur"",""tomat""]",dev,0.1,1.0
+BN01,"[""bawang bombai"",""bawang merah"",""bawang putih"",""kecap manis"",""telur"",""tomat""]",dev,0.2,1.0
+BN01,"[""bawang bombai"",""bawang merah"",""bawang putih"",""kecap manis"",""telur"",""tomat""]",dev,0.3,1.0
+BN01,"[""bawang bombai"",""bawang merah"",""bawang putih"",""kecap manis"",""telur"",""tomat""]",dev,0.5,1.0
+BN02,"[""cabai merah"",""kemiri"",""ketumbar"",""lengkuas""]",dev,0.0,0.6769125582181961
+BN02,"[""cabai merah"",""kemiri"",""ketumbar"",""lengkuas""]",dev,0.05,0.6769125582181961
+BN02,"[""cabai merah"",""kemiri"",""ketumbar"",""lengkuas""]",dev,0.1,0.6769125582181961
+BN02,"[""cabai merah"",""kemiri"",""ketumbar"",""lengkuas""]",dev,0.2,0.7367184225693565
+BN02,"[""cabai merah"",""kemiri"",""ketumbar"",""lengkuas""]",dev,0.3,0.7223757977089426
+BN02,"[""cabai merah"",""kemiri"",""ketumbar"",""lengkuas""]",dev,0.5,0.7660170824159508
+BN04,"[""bawang merah"",""bawang putih"",""cabai merah"",""cabai rawit"",""kunyit"",""tomat""]",dev,0.0,1.0
+BN04,"[""bawang merah"",""bawang putih"",""cabai merah"",""cabai rawit"",""kunyit"",""tomat""]",dev,0.05,1.0
+BN04,"[""bawang merah"",""bawang putih"",""cabai merah"",""cabai rawit"",""kunyit"",""tomat""]",dev,0.1,1.0
+BN04,"[""bawang merah"",""bawang putih"",""cabai merah"",""cabai rawit"",""kunyit"",""tomat""]",dev,0.2,1.0
+BN04,"[""bawang merah"",""bawang putih"",""cabai merah"",""cabai rawit"",""kunyit"",""tomat""]",dev,0.3,1.0
+BN04,"[""bawang merah"",""bawang putih"",""cabai merah"",""cabai rawit"",""kunyit"",""tomat""]",dev,0.5,1.0
+BN05,"[""bawang merah"",""cabai"",""daun jeruk"",""kemiri"",""ketumbar"",""kunyit""]",dev,0.0,0.7787581303657785
+BN05,"[""bawang merah"",""cabai"",""daun jeruk"",""kemiri"",""ketumbar"",""kunyit""]",dev,0.05,0.7787581303657785
+BN05,"[""bawang merah"",""cabai"",""daun jeruk"",""kemiri"",""ketumbar"",""kunyit""]",dev,0.1,0.7244068437519225
+BN05,"[""bawang merah"",""cabai"",""daun jeruk"",""kemiri"",""ketumbar"",""kunyit""]",dev,0.2,0.7055338944283357
+BN05,"[""bawang merah"",""cabai"",""daun jeruk"",""kemiri"",""ketumbar"",""kunyit""]",dev,0.3,0.7291734010062353
+BN05,"[""bawang merah"",""cabai"",""daun jeruk"",""kemiri"",""ketumbar"",""kunyit""]",dev,0.5,0.6794384131615367
+BN06,"[""bawang merah"",""bawang putih"",""bayam"",""tahu"",""tomat""]",dev,0.0,0.9580777588003657
+BN06,"[""bawang merah"",""bawang putih"",""bayam"",""tahu"",""tomat""]",dev,0.05,0.9621404437403491
+BN06,"[""bawang merah"",""bawang putih"",""bayam"",""tahu"",""tomat""]",dev,0.1,0.9621404437403491
+BN06,"[""bawang merah"",""bawang putih"",""bayam"",""tahu"",""tomat""]",dev,0.2,1.0
+BN06,"[""bawang merah"",""bawang putih"",""bayam"",""tahu"",""tomat""]",dev,0.3,1.0
+BN06,"[""bawang merah"",""bawang putih"",""bayam"",""tahu"",""tomat""]",dev,0.5,0.9513467899190737
+BN07,"[""bawang goreng"",""bawang merah"",""kunyit"",""lengkuas"",""serai""]",dev,0.0,0.9414425724425358
+BN07,"[""bawang goreng"",""bawang merah"",""kunyit"",""lengkuas"",""serai""]",dev,0.05,0.9713149616028307
+BN07,"[""bawang goreng"",""bawang merah"",""kunyit"",""lengkuas"",""serai""]",dev,0.1,1.0
+BN07,"[""bawang goreng"",""bawang merah"",""kunyit"",""lengkuas"",""serai""]",dev,0.2,0.9453296139120055
+BN07,"[""bawang goreng"",""bawang merah"",""kunyit"",""lengkuas"",""serai""]",dev,0.3,0.8297174293677949
+BN07,"[""bawang goreng"",""bawang merah"",""kunyit"",""lengkuas"",""serai""]",dev,0.5,0.7083230269556703
+BN09,"[""bawang bombai"",""bawang putih"",""kecap manis"",""telur""]",dev,0.0,1.0
+BN09,"[""bawang bombai"",""bawang putih"",""kecap manis"",""telur""]",dev,0.05,1.0
+BN09,"[""bawang bombai"",""bawang putih"",""kecap manis"",""telur""]",dev,0.1,1.0
+BN09,"[""bawang bombai"",""bawang putih"",""kecap manis"",""telur""]",dev,0.2,1.0
+BN09,"[""bawang bombai"",""bawang putih"",""kecap manis"",""telur""]",dev,0.3,1.0
+BN09,"[""bawang bombai"",""bawang putih"",""kecap manis"",""telur""]",dev,0.5,0.9636452638863133
+BN10,"[""bawang merah"",""bawang putih"",""cabai merah"",""kemiri"",""tomat""]",dev,0.0,1.0
+BN10,"[""bawang merah"",""bawang putih"",""cabai merah"",""kemiri"",""tomat""]",dev,0.05,1.0
+BN10,"[""bawang merah"",""bawang putih"",""cabai merah"",""kemiri"",""tomat""]",dev,0.1,1.0
+BN10,"[""bawang merah"",""bawang putih"",""cabai merah"",""kemiri"",""tomat""]",dev,0.2,1.0
+BN10,"[""bawang merah"",""bawang putih"",""cabai merah"",""kemiri"",""tomat""]",dev,0.3,1.0
+BN10,"[""bawang merah"",""bawang putih"",""cabai merah"",""kemiri"",""tomat""]",dev,0.5,1.0
+BN12,"[""bawang merah"",""bawang putih"",""gula merah"",""lengkuas"",""tempe""]",dev,0.0,0.9257857076266625
+BN12,"[""bawang merah"",""bawang putih"",""gula merah"",""lengkuas"",""tempe""]",dev,0.05,0.9224654597764764
+BN12,"[""bawang merah"",""bawang putih"",""gula merah"",""lengkuas"",""tempe""]",dev,0.1,0.8820480387228063
+BN12,"[""bawang merah"",""bawang putih"",""gula merah"",""lengkuas"",""tempe""]",dev,0.2,0.8805432185768421
+BN12,"[""bawang merah"",""bawang putih"",""gula merah"",""lengkuas"",""tempe""]",dev,0.3,0.8805432185768421
+BN12,"[""bawang merah"",""bawang putih"",""gula merah"",""lengkuas"",""tempe""]",dev,0.5,0.8805432185768421
+CN01,"[""ayam"",""bawang merah"",""bawang putih"",""cabai rawit"",""daun jeruk"",""kemiri"",""saus sambal"",""saus tiram""]",dev,0.0,0.874233276401097
+CN01,"[""ayam"",""bawang merah"",""bawang putih"",""cabai rawit"",""daun jeruk"",""kemiri"",""saus sambal"",""saus tiram""]",dev,0.05,0.874233276401097
+CN01,"[""ayam"",""bawang merah"",""bawang putih"",""cabai rawit"",""daun jeruk"",""kemiri"",""saus sambal"",""saus tiram""]",dev,0.1,0.9458352203602566
+CN01,"[""ayam"",""bawang merah"",""bawang putih"",""cabai rawit"",""daun jeruk"",""kemiri"",""saus sambal"",""saus tiram""]",dev,0.2,0.9458352203602566
+CN01,"[""ayam"",""bawang merah"",""bawang putih"",""cabai rawit"",""daun jeruk"",""kemiri"",""saus sambal"",""saus tiram""]",dev,0.3,0.9603250160361273
+CN01,"[""ayam"",""bawang merah"",""bawang putih"",""cabai rawit"",""daun jeruk"",""kemiri"",""saus sambal"",""saus tiram""]",dev,0.5,0.8588396608872276
+CN03,"[""bawang merah"",""bawang putih"",""jintan"",""ketumbar"",""kunyit"",""santan"",""serai""]",dev,0.0,0.6575948057301267
+CN03,"[""bawang merah"",""bawang putih"",""jintan"",""ketumbar"",""kunyit"",""santan"",""serai""]",dev,0.05,0.6575948057301267
+CN03,"[""bawang merah"",""bawang putih"",""jintan"",""ketumbar"",""kunyit"",""santan"",""serai""]",dev,0.1,0.6575948057301267
+CN03,"[""bawang merah"",""bawang putih"",""jintan"",""ketumbar"",""kunyit"",""santan"",""serai""]",dev,0.2,0.7247223507454693
+CN03,"[""bawang merah"",""bawang putih"",""jintan"",""ketumbar"",""kunyit"",""santan"",""serai""]",dev,0.3,0.7569046677178213
+CN03,"[""bawang merah"",""bawang putih"",""jintan"",""ketumbar"",""kunyit"",""santan"",""serai""]",dev,0.5,0.7472039044602202
+CN04,"[""bawang merah"",""bawang putih"",""daun bawang"",""kecap asin"",""tepung maizena"",""udang"",""wortel""]",dev,0.0,0.8865613677260856
+CN04,"[""bawang merah"",""bawang putih"",""daun bawang"",""kecap asin"",""tepung maizena"",""udang"",""wortel""]",dev,0.05,0.8708334548527368
+CN04,"[""bawang merah"",""bawang putih"",""daun bawang"",""kecap asin"",""tepung maizena"",""udang"",""wortel""]",dev,0.1,0.853938047675516
+CN04,"[""bawang merah"",""bawang putih"",""daun bawang"",""kecap asin"",""tepung maizena"",""udang"",""wortel""]",dev,0.2,0.7731227354521711
+CN04,"[""bawang merah"",""bawang putih"",""daun bawang"",""kecap asin"",""tepung maizena"",""udang"",""wortel""]",dev,0.3,0.7731227354521711
+CN04,"[""bawang merah"",""bawang putih"",""daun bawang"",""kecap asin"",""tepung maizena"",""udang"",""wortel""]",dev,0.5,0.7731227354521711
+CN05,"[""bawang bombai"",""bawang merah"",""bawang putih"",""daun bawang"",""gula merah"",""kecap ikan"",""kecap manis"",""kubis"",""telur"",""wortel""]",dev,0.0,0.8610869181229891
+CN05,"[""bawang bombai"",""bawang merah"",""bawang putih"",""daun bawang"",""gula merah"",""kecap ikan"",""kecap manis"",""kubis"",""telur"",""wortel""]",dev,0.05,0.9094804842465699
+CN05,"[""bawang bombai"",""bawang merah"",""bawang putih"",""daun bawang"",""gula merah"",""kecap ikan"",""kecap manis"",""kubis"",""telur"",""wortel""]",dev,0.1,0.871620927986919
+CN05,"[""bawang bombai"",""bawang merah"",""bawang putih"",""daun bawang"",""gula merah"",""kecap ikan"",""kecap manis"",""kubis"",""telur"",""wortel""]",dev,0.2,0.8791712690774832
+CN05,"[""bawang bombai"",""bawang merah"",""bawang putih"",""daun bawang"",""gula merah"",""kecap ikan"",""kecap manis"",""kubis"",""telur"",""wortel""]",dev,0.3,0.9173414328953917
+CN05,"[""bawang bombai"",""bawang merah"",""bawang putih"",""daun bawang"",""gula merah"",""kecap ikan"",""kecap manis"",""kubis"",""telur"",""wortel""]",dev,0.5,0.8697495647555668
+CN06,"[""bawang putih"",""cabai rawit"",""daun bawang"",""kecap asin"",""saus sambal"",""saus tiram"",""tepung maizena""]",dev,0.0,0.9552009891550426
+CN06,"[""bawang putih"",""cabai rawit"",""daun bawang"",""kecap asin"",""saus sambal"",""saus tiram"",""tepung maizena""]",dev,0.05,0.9621404437403491
+CN06,"[""bawang putih"",""cabai rawit"",""daun bawang"",""kecap asin"",""saus sambal"",""saus tiram"",""tepung maizena""]",dev,0.1,0.9636452638863133
+CN06,"[""bawang putih"",""cabai rawit"",""daun bawang"",""kecap asin"",""saus sambal"",""saus tiram"",""tepung maizena""]",dev,0.2,0.9239702799224406
+CN06,"[""bawang putih"",""cabai rawit"",""daun bawang"",""kecap asin"",""saus sambal"",""saus tiram"",""tepung maizena""]",dev,0.3,0.9094245487194395
+CN06,"[""bawang putih"",""cabai rawit"",""daun bawang"",""kecap asin"",""saus sambal"",""saus tiram"",""tepung maizena""]",dev,0.5,0.8379914649676462
+CN07,"[""ayam"",""bawang bombai"",""bawang putih"",""kecap asin"",""minyak wijen"",""saus tiram"",""tepung maizena"",""wortel""]",dev,0.0,1.0
+CN07,"[""ayam"",""bawang bombai"",""bawang putih"",""kecap asin"",""minyak wijen"",""saus tiram"",""tepung maizena"",""wortel""]",dev,0.05,1.0
+CN07,"[""ayam"",""bawang bombai"",""bawang putih"",""kecap asin"",""minyak wijen"",""saus tiram"",""tepung maizena"",""wortel""]",dev,0.1,1.0
+CN07,"[""ayam"",""bawang bombai"",""bawang putih"",""kecap asin"",""minyak wijen"",""saus tiram"",""tepung maizena"",""wortel""]",dev,0.2,1.0
+CN07,"[""ayam"",""bawang bombai"",""bawang putih"",""kecap asin"",""minyak wijen"",""saus tiram"",""tepung maizena"",""wortel""]",dev,0.3,1.0
+CN07,"[""ayam"",""bawang bombai"",""bawang putih"",""kecap asin"",""minyak wijen"",""saus tiram"",""tepung maizena"",""wortel""]",dev,0.5,0.9636452638863133
+CN08,"[""bawang bombai"",""bawang merah"",""bawang putih"",""telur"",""tempe"",""tepung roti"",""tepung sagu"",""tepung terigu"",""wortel""]",dev,0.0,0.9257857076266625
+CN08,"[""bawang bombai"",""bawang merah"",""bawang putih"",""telur"",""tempe"",""tepung roti"",""tepung sagu"",""tepung terigu"",""wortel""]",dev,0.05,0.9603250160361273
+CN08,"[""bawang bombai"",""bawang merah"",""bawang putih"",""telur"",""tempe"",""tepung roti"",""tepung sagu"",""tepung terigu"",""wortel""]",dev,0.1,0.9257857076266625
+CN08,"[""bawang bombai"",""bawang merah"",""bawang putih"",""telur"",""tempe"",""tepung roti"",""tepung sagu"",""tepung terigu"",""wortel""]",dev,0.2,0.9257857076266625
+CN08,"[""bawang bombai"",""bawang merah"",""bawang putih"",""telur"",""tempe"",""tepung roti"",""tepung sagu"",""tepung terigu"",""wortel""]",dev,0.3,0.9224654597764764
+CN08,"[""bawang bombai"",""bawang merah"",""bawang putih"",""telur"",""tempe"",""tepung roti"",""tepung sagu"",""tepung terigu"",""wortel""]",dev,0.5,0.82525870433333
+CN09,"[""bawang merah"",""bawang putih"",""cabai merah"",""cabai rawit"",""daun bawang"",""ikan"",""lengkuas"",""tahu"",""tomat""]",dev,0.0,0.9552009891550426
+CN09,"[""bawang merah"",""bawang putih"",""cabai merah"",""cabai rawit"",""daun bawang"",""ikan"",""lengkuas"",""tahu"",""tomat""]",dev,0.05,0.9458352203602566
+CN09,"[""bawang merah"",""bawang putih"",""cabai merah"",""cabai rawit"",""daun bawang"",""ikan"",""lengkuas"",""tahu"",""tomat""]",dev,0.1,0.9371166382005486
+CN09,"[""bawang merah"",""bawang putih"",""cabai merah"",""cabai rawit"",""daun bawang"",""ikan"",""lengkuas"",""tahu"",""tomat""]",dev,0.2,0.9371166382005486
+CN09,"[""bawang merah"",""bawang putih"",""cabai merah"",""cabai rawit"",""daun bawang"",""ikan"",""lengkuas"",""tahu"",""tomat""]",dev,0.3,0.9371166382005486
+CN09,"[""bawang merah"",""bawang putih"",""cabai merah"",""cabai rawit"",""daun bawang"",""ikan"",""lengkuas"",""tahu"",""tomat""]",dev,0.5,0.9371166382005486
+CN10,"[""bawang merah"",""bawang putih"",""cabai merah"",""cabai rawit"",""ikan"",""kemiri"",""kunyit""]",dev,0.0,1.0
+CN10,"[""bawang merah"",""bawang putih"",""cabai merah"",""cabai rawit"",""ikan"",""kemiri"",""kunyit""]",dev,0.05,1.0
+CN10,"[""bawang merah"",""bawang putih"",""cabai merah"",""cabai rawit"",""ikan"",""kemiri"",""kunyit""]",dev,0.1,1.0
+CN10,"[""bawang merah"",""bawang putih"",""cabai merah"",""cabai rawit"",""ikan"",""kemiri"",""kunyit""]",dev,0.2,0.9603250160361273
+CN10,"[""bawang merah"",""bawang putih"",""cabai merah"",""cabai rawit"",""ikan"",""kemiri"",""kunyit""]",dev,0.3,0.9552009891550426
+CN10,"[""bawang merah"",""bawang putih"",""cabai merah"",""cabai rawit"",""ikan"",""kemiri"",""kunyit""]",dev,0.5,0.871620927986919
+DN02,"[""bawang merah"",""bawang putih"",""kecap manis""]",dev,0.0,1.0
+DN02,"[""bawang merah"",""bawang putih"",""kecap manis""]",dev,0.05,1.0
+DN02,"[""bawang merah"",""bawang putih"",""kecap manis""]",dev,0.1,1.0
+DN02,"[""bawang merah"",""bawang putih"",""kecap manis""]",dev,0.2,1.0
+DN02,"[""bawang merah"",""bawang putih"",""kecap manis""]",dev,0.3,0.9636452638863133
+DN02,"[""bawang merah"",""bawang putih"",""kecap manis""]",dev,0.5,0.8805432185768421
+DN05,"[""bawang bombai"",""kuning telur"",""putih telur""]",dev,0.0,0.6248860537989133
+DN05,"[""bawang bombai"",""kuning telur"",""putih telur""]",dev,0.05,0.7203464868883807
+DN05,"[""bawang bombai"",""kuning telur"",""putih telur""]",dev,0.1,0.7377032386053667
+DN05,"[""bawang bombai"",""kuning telur"",""putih telur""]",dev,0.2,0.6383504127205316
+DN05,"[""bawang bombai"",""kuning telur"",""putih telur""]",dev,0.3,0.6645057132284412
+DN05,"[""bawang bombai"",""kuning telur"",""putih telur""]",dev,0.5,0.5896084319766756
+DN06,"[""bawang putih"",""kemiri"",""kunyit"",""tomat""]",dev,0.0,0.9134166588977729
+DN06,"[""bawang putih"",""kemiri"",""kunyit"",""tomat""]",dev,0.05,0.9134166588977729
+DN06,"[""bawang putih"",""kemiri"",""kunyit"",""tomat""]",dev,0.1,0.901447006056365
+DN06,"[""bawang putih"",""kemiri"",""kunyit"",""tomat""]",dev,0.2,0.8319567064488885
+DN06,"[""bawang putih"",""kemiri"",""kunyit"",""tomat""]",dev,0.3,0.768576183662953
+DN06,"[""bawang putih"",""kemiri"",""kunyit"",""tomat""]",dev,0.5,0.7436041517241594
+DN07,"[""bawang merah"",""bawang putih"",""cabai merah"",""cabai rawit"",""kubis"",""seledri""]",dev,0.0,0.8342986484798789
+DN07,"[""bawang merah"",""bawang putih"",""cabai merah"",""cabai rawit"",""kubis"",""seledri""]",dev,0.05,0.8381528477158477
+DN07,"[""bawang merah"",""bawang putih"",""cabai merah"",""cabai rawit"",""kubis"",""seledri""]",dev,0.1,0.8465411869199879
+DN07,"[""bawang merah"",""bawang putih"",""cabai merah"",""cabai rawit"",""kubis"",""seledri""]",dev,0.2,0.9206500320722545
+DN07,"[""bawang merah"",""bawang putih"",""cabai merah"",""cabai rawit"",""kubis"",""seledri""]",dev,0.3,0.9371166382005486
+DN07,"[""bawang merah"",""bawang putih"",""cabai merah"",""cabai rawit"",""kubis"",""seledri""]",dev,0.5,0.9603250160361273
+DN08,"[""asam jawa"",""bawang merah"",""daging kambing"",""gula merah"",""serai""]",dev,0.0,1.0
+DN08,"[""asam jawa"",""bawang merah"",""daging kambing"",""gula merah"",""serai""]",dev,0.05,1.0
+DN08,"[""asam jawa"",""bawang merah"",""daging kambing"",""gula merah"",""serai""]",dev,0.1,1.0
+DN08,"[""asam jawa"",""bawang merah"",""daging kambing"",""gula merah"",""serai""]",dev,0.2,1.0
+DN08,"[""asam jawa"",""bawang merah"",""daging kambing"",""gula merah"",""serai""]",dev,0.3,1.0
+DN08,"[""asam jawa"",""bawang merah"",""daging kambing"",""gula merah"",""serai""]",dev,0.5,1.0
+DN09,"[""bawang merah"",""bawang putih"",""daun jeruk"",""kunyit"",""lengkuas"",""santan"",""serai""]",dev,0.0,0.792658502736906
+DN09,"[""bawang merah"",""bawang putih"",""daun jeruk"",""kunyit"",""lengkuas"",""santan"",""serai""]",dev,0.05,0.7993894716181981
+DN09,"[""bawang merah"",""bawang putih"",""daun jeruk"",""kunyit"",""lengkuas"",""santan"",""serai""]",dev,0.1,0.8372490278778489
+DN09,"[""bawang merah"",""bawang putih"",""daun jeruk"",""kunyit"",""lengkuas"",""santan"",""serai""]",dev,0.2,0.8229677179059928
+DN09,"[""bawang merah"",""bawang putih"",""daun jeruk"",""kunyit"",""lengkuas"",""santan"",""serai""]",dev,0.3,0.8575070263154576
+DN09,"[""bawang merah"",""bawang putih"",""daun jeruk"",""kunyit"",""lengkuas"",""santan"",""serai""]",dev,0.5,0.8686882228144654
+DN10,"[""bawang merah"",""bawang putih"",""ketumbar"",""kunyit"",""lengkuas"",""tomat""]",dev,0.0,0.6613242740520554
+DN10,"[""bawang merah"",""bawang putih"",""ketumbar"",""kunyit"",""lengkuas"",""tomat""]",dev,0.05,0.6628290941980197
+DN10,"[""bawang merah"",""bawang putih"",""ketumbar"",""kunyit"",""lengkuas"",""tomat""]",dev,0.1,0.6534633254032337
+DN10,"[""bawang merah"",""bawang putih"",""ketumbar"",""kunyit"",""lengkuas"",""tomat""]",dev,0.2,0.6392331736847084
+DN10,"[""bawang merah"",""bawang putih"",""ketumbar"",""kunyit"",""lengkuas"",""tomat""]",dev,0.3,0.6721771887672893
+DN10,"[""bawang merah"",""bawang putih"",""ketumbar"",""kunyit"",""lengkuas"",""tomat""]",dev,0.5,0.6573175246392027
+DN11,"[""bawang merah"",""kemiri"",""kunyit""]",dev,0.0,0.5864506191867794
+DN11,"[""bawang merah"",""kemiri"",""kunyit""]",dev,0.05,0.5864506191867794
+DN11,"[""bawang merah"",""kemiri"",""kunyit""]",dev,0.1,0.5820576813129512
+DN11,"[""bawang merah"",""kemiri"",""kunyit""]",dev,0.2,0.4501042183524982
+DN11,"[""bawang merah"",""kemiri"",""kunyit""]",dev,0.3,0.40297355357339026
+DN11,"[""bawang merah"",""kemiri"",""kunyit""]",dev,0.5,0.3960943160721738
+DN12,"[""cabai merah"",""daun jeruk"",""ikan"",""serai"",""tomat""]",dev,0.0,0.9278511210730238
+DN12,"[""cabai merah"",""daun jeruk"",""ikan"",""serai"",""tomat""]",dev,0.05,0.9278511210730238
+DN12,"[""cabai merah"",""daun jeruk"",""ikan"",""serai"",""tomat""]",dev,0.1,0.9278511210730238
+DN12,"[""cabai merah"",""daun jeruk"",""ikan"",""serai"",""tomat""]",dev,0.2,0.9278511210730238
+DN12,"[""cabai merah"",""daun jeruk"",""ikan"",""serai"",""tomat""]",dev,0.3,0.9278511210730238
+DN12,"[""cabai merah"",""daun jeruk"",""ikan"",""serai"",""tomat""]",dev,0.5,0.8753488749102807

@@ -1,0 +1,16 @@
+{
+  "fusion": "convex blend of gated V1 / sum positive weights and gated candidate-minmax BGE cosine",
+  "grid": [
+    0.0,
+    0.05,
+    0.1,
+    0.2,
+    0.3,
+    0.5
+  ],
+  "metric": "mean nDCG@10 (all dev queries)",
+  "selected_w_semantic": 0.05,
+  "split": "dev",
+  "status": "exploratory; proxy rubric is overlap-based and old split has been inspected",
+  "tie_break": "smallest semantic weight within 1e-12 of best score"
+}

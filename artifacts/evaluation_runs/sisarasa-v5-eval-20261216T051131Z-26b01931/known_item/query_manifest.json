@@ -1,0 +1,1196 @@
+[
+  {
+    "expected_core_ingredients": [
+      "ketumbar",
+      "mentega",
+      "telur"
+    ],
+    "family_id": "[\"ketumbar\",\"mentega\",\"telur\"]",
+    "normalization_exact_match": true,
+    "observed_core_ingredients": [
+      "ketumbar",
+      "mentega",
+      "telur"
+    ],
+    "query_id": "KI001",
+    "query_text": "ketumbar, mentega, telur",
+    "reference_query_text": "ketumbar, mentega, telur",
+    "scenario": "known_item",
+    "source": "corpus_target",
+    "split": "test",
+    "target_doc_id": "SR_004797",
+    "target_family_ids": [
+      "SR_004797"
+    ],
+    "target_family_key": "SR_004797:[\"ketumbar\",\"mentega\",\"telur\"]"
+  },
+  {
+    "expected_core_ingredients": [
+      "bawang merah",
+      "cabai rawit",
+      "minyak wijen"
+    ],
+    "family_id": "[\"bawang merah\",\"cabai rawit\",\"minyak wijen\"]",
+    "normalization_exact_match": true,
+    "observed_core_ingredients": [
+      "bawang merah",
+      "cabai rawit",
+      "minyak wijen"
+    ],
+    "query_id": "KI002",
+    "query_text": "bawang merah, cabai rawit, minyak wijen",
+    "reference_query_text": "bawang merah, cabai rawit, minyak wijen",
+    "scenario": "known_item",
+    "source": "corpus_target",
+    "split": "test",
+    "target_doc_id": "SR_007935",
+    "target_family_ids": [
+      "SR_007935"
+    ],
+    "target_family_key": "SR_007935:[\"bawang merah\",\"cabai rawit\",\"minyak wijen\"]"
+  },
+  {
+    "expected_core_ingredients": [
+      "bawang merah",
+      "kemiri",
+      "santan"
+    ],
+    "family_id": "[\"bawang merah\",\"kemiri\",\"santan\"]",
+    "normalization_exact_match": true,
+    "observed_core_ingredients": [
+      "bawang merah",
+      "kemiri",
+      "santan"
+    ],
+    "query_id": "KI003",
+    "query_text": "bawang merah, kemiri, santan",
+    "reference_query_text": "bawang merah, kemiri, santan",
+    "scenario": "known_item",
+    "source": "corpus_target",
+    "split": "dev",
+    "target_doc_id": "SR_046344",
+    "target_family_ids": [
+      "SR_046344"
+    ],
+    "target_family_key": "SR_046344:[\"bawang merah\",\"kemiri\",\"santan\"]"
+  },
+  {
+    "expected_core_ingredients": [
+      "bawang merah",
+      "ketumbar",
+      "kunyit"
+    ],
+    "family_id": "[\"bawang merah\",\"ketumbar\",\"kunyit\"]",
+    "normalization_exact_match": true,
+    "observed_core_ingredients": [
+      "bawang merah",
+      "ketumbar",
+      "kunyit"
+    ],
+    "query_id": "KI004",
+    "query_text": "bawang merah, ketumbar, kunyit",
+    "reference_query_text": "bawang merah, ketumbar, kunyit",
+    "scenario": "known_item",
+    "source": "corpus_target",
+    "split": "dev",
+    "target_doc_id": "SR_037275",
+    "target_family_ids": [
+      "SR_037275"
+    ],
+    "target_family_key": "SR_037275:[\"bawang merah\",\"ketumbar\",\"kunyit\"]"
+  },
+  {
+    "expected_core_ingredients": [
+      "bawang merah",
+      "bawang putih",
+      "cabai merah"
+    ],
+    "family_id": "[\"bawang merah\",\"bawang putih\",\"cabai merah\"]",
+    "normalization_exact_match": true,
+    "observed_core_ingredients": [
+      "bawang merah",
+      "bawang putih",
+      "cabai merah"
+    ],
+    "query_id": "KI005",
+    "query_text": "bawang merah, bawang putih, cabai merah",
+    "reference_query_text": "bawang merah, bawang putih, cabai merah",
+    "scenario": "known_item",
+    "source": "corpus_target",
+    "split": "test",
+    "target_doc_id": "SR_034506",
+    "target_family_ids": [
+      "SR_034506"
+    ],
+    "target_family_key": "SR_034506:[\"bawang merah\",\"bawang putih\",\"cabai merah\"]"
+  },
+  {
+    "expected_core_ingredients": [
+      "bawang bombai",
+      "daun bawang",
+      "tomat"
+    ],
+    "family_id": "[\"bawang bombai\",\"daun bawang\",\"tomat\"]",
+    "normalization_exact_match": true,
+    "observed_core_ingredients": [
+      "bawang bombai",
+      "daun bawang",
+      "tomat"
+    ],
+    "query_id": "KI006",
+    "query_text": "bawang bombai, daun bawang, tomat",
+    "reference_query_text": "bawang bombai, daun bawang, tomat",
+    "scenario": "known_item",
+    "source": "corpus_target",
+    "split": "dev",
+    "target_doc_id": "SR_039226",
+    "target_family_ids": [
+      "SR_039226"
+    ],
+    "target_family_key": "SR_039226:[\"bawang bombai\",\"daun bawang\",\"tomat\"]"
+  },
+  {
+    "expected_core_ingredients": [
+      "cabai merah",
+      "kecap inggris",
+      "tahu"
+    ],
+    "family_id": "[\"cabai merah\",\"kecap inggris\",\"tahu\"]",
+    "normalization_exact_match": true,
+    "observed_core_ingredients": [
+      "cabai merah",
+      "kecap inggris",
+      "tahu"
+    ],
+    "query_id": "KI007",
+    "query_text": "cabai merah, kecap inggris, tahu",
+    "reference_query_text": "cabai merah, kecap inggris, tahu",
+    "scenario": "known_item",
+    "source": "corpus_target",
+    "split": "dev",
+    "target_doc_id": "SR_033660",
+    "target_family_ids": [
+      "SR_033660"
+    ],
+    "target_family_key": "SR_033660:[\"cabai merah\",\"kecap inggris\",\"tahu\"]"
+  },
+  {
+    "expected_core_ingredients": [
+      "bawang merah",
+      "cabai merah",
+      "gula merah"
+    ],
+    "family_id": "[\"bawang merah\",\"cabai merah\",\"gula merah\"]",
+    "normalization_exact_match": true,
+    "observed_core_ingredients": [
+      "bawang merah",
+      "cabai merah",
+      "gula merah"
+    ],
+    "query_id": "KI008",
+    "query_text": "bawang merah, cabai merah, gula merah",
+    "reference_query_text": "bawang merah, cabai merah, gula merah",
+    "scenario": "known_item",
+    "source": "corpus_target",
+    "split": "dev",
+    "target_doc_id": "SR_058831",
+    "target_family_ids": [
+      "SR_058831"
+    ],
+    "target_family_key": "SR_058831:[\"bawang merah\",\"cabai merah\",\"gula merah\"]"
+  },
+  {
+    "expected_core_ingredients": [
+      "ayam",
+      "bawang goreng",
+      "bawang putih"
+    ],
+    "family_id": "[\"ayam\",\"bawang goreng\",\"bawang putih\"]",
+    "normalization_exact_match": true,
+    "observed_core_ingredients": [
+      "ayam",
+      "bawang goreng",
+      "bawang putih"
+    ],
+    "query_id": "KI009",
+    "query_text": "ayam, bawang goreng, bawang putih",
+    "reference_query_text": "ayam, bawang goreng, bawang putih",
+    "scenario": "known_item",
+    "source": "corpus_target",
+    "split": "dev",
+    "target_doc_id": "SR_047834",
+    "target_family_ids": [
+      "SR_047834"
+    ],
+    "target_family_key": "SR_047834:[\"ayam\",\"bawang goreng\",\"bawang putih\"]"
+  },
+  {
+    "expected_core_ingredients": [
+      "ayam",
+      "bawang putih"
+    ],
+    "family_id": "[\"ayam\",\"bawang putih\"]",
+    "normalization_exact_match": true,
+    "observed_core_ingredients": [
+      "ayam",
+      "bawang putih"
+    ],
+    "query_id": "KI010",
+    "query_text": "ayam, bawang putih",
+    "reference_query_text": "ayam, bawang putih",
+    "scenario": "known_item",
+    "source": "corpus_target",
+    "split": "dev",
+    "target_doc_id": "SR_039995",
+    "target_family_ids": [
+      "SR_039995"
+    ],
+    "target_family_key": "SR_039995:[\"ayam\",\"bawang putih\"]"
+  },
+  {
+    "expected_core_ingredients": [
+      "bawang merah",
+      "cabai rawit",
+      "daun jeruk"
+    ],
+    "family_id": "[\"bawang merah\",\"cabai rawit\",\"daun jeruk\"]",
+    "normalization_exact_match": true,
+    "observed_core_ingredients": [
+      "bawang merah",
+      "cabai rawit",
+      "daun jeruk"
+    ],
+    "query_id": "KI011",
+    "query_text": "bawang merah, cabai rawit, daun jeruk",
+    "reference_query_text": "bawang merah, cabai rawit, daun jeruk",
+    "scenario": "known_item",
+    "source": "corpus_target",
+    "split": "dev",
+    "target_doc_id": "SR_004482",
+    "target_family_ids": [
+      "SR_004482"
+    ],
+    "target_family_key": "SR_004482:[\"bawang merah\",\"cabai rawit\",\"daun jeruk\"]"
+  },
+  {
+    "expected_core_ingredients": [
+      "ayam",
+      "bawang merah",
+      "kunyit"
+    ],
+    "family_id": "[\"ayam\",\"bawang merah\",\"kunyit\"]",
+    "normalization_exact_match": true,
+    "observed_core_ingredients": [
+      "ayam",
+      "bawang merah",
+      "kunyit"
+    ],
+    "query_id": "KI012",
+    "query_text": "ayam, bawang merah, kunyit",
+    "reference_query_text": "ayam, bawang merah, kunyit",
+    "scenario": "known_item",
+    "source": "corpus_target",
+    "split": "test",
+    "target_doc_id": "SR_039067",
+    "target_family_ids": [
+      "SR_039067"
+    ],
+    "target_family_key": "SR_039067:[\"ayam\",\"bawang merah\",\"kunyit\"]"
+  },
+  {
+    "expected_core_ingredients": [
+      "air asam jawa",
+      "bawang merah",
+      "cabai hijau"
+    ],
+    "family_id": "[\"air asam jawa\",\"bawang merah\",\"cabai hijau\"]",
+    "normalization_exact_match": true,
+    "observed_core_ingredients": [
+      "air asam jawa",
+      "bawang merah",
+      "cabai hijau"
+    ],
+    "query_id": "KI013",
+    "query_text": "air asam jawa, bawang merah, cabai hijau",
+    "reference_query_text": "air asam jawa, bawang merah, cabai hijau",
+    "scenario": "known_item",
+    "source": "corpus_target",
+    "split": "test",
+    "target_doc_id": "SR_041261",
+    "target_family_ids": [
+      "SR_041261"
+    ],
+    "target_family_key": "SR_041261:[\"air asam jawa\",\"bawang merah\",\"cabai hijau\"]"
+  },
+  {
+    "expected_core_ingredients": [
+      "bawang putih",
+      "cabai merah",
+      "cabai rawit"
+    ],
+    "family_id": "[\"bawang putih\",\"cabai merah\",\"cabai rawit\"]",
+    "normalization_exact_match": true,
+    "observed_core_ingredients": [
+      "bawang putih",
+      "cabai merah",
+      "cabai rawit"
+    ],
+    "query_id": "KI014",
+    "query_text": "bawang putih, cabai merah, cabai rawit",
+    "reference_query_text": "bawang putih, cabai merah, cabai rawit",
+    "scenario": "known_item",
+    "source": "corpus_target",
+    "split": "dev",
+    "target_doc_id": "SR_034817",
+    "target_family_ids": [
+      "SR_034817"
+    ],
+    "target_family_key": "SR_034817:[\"bawang putih\",\"cabai merah\",\"cabai rawit\"]"
+  },
+  {
+    "expected_core_ingredients": [
+      "bawang putih",
+      "ketumbar",
+      "lengkuas"
+    ],
+    "family_id": "[\"bawang putih\",\"ketumbar\",\"lengkuas\"]",
+    "normalization_exact_match": true,
+    "observed_core_ingredients": [
+      "bawang putih",
+      "ketumbar",
+      "lengkuas"
+    ],
+    "query_id": "KI015",
+    "query_text": "bawang putih, ketumbar, lengkuas",
+    "reference_query_text": "bawang putih, ketumbar, lengkuas",
+    "scenario": "known_item",
+    "source": "corpus_target",
+    "split": "dev",
+    "target_doc_id": "SR_026353",
+    "target_family_ids": [
+      "SR_026353"
+    ],
+    "target_family_key": "SR_026353:[\"bawang putih\",\"ketumbar\",\"lengkuas\"]"
+  },
+  {
+    "expected_core_ingredients": [
+      "kecap asin",
+      "saus tiram",
+      "tepung maizena"
+    ],
+    "family_id": "[\"kecap asin\",\"saus tiram\",\"tepung maizena\"]",
+    "normalization_exact_match": true,
+    "observed_core_ingredients": [
+      "kecap asin",
+      "saus tiram",
+      "tepung maizena"
+    ],
+    "query_id": "KI016",
+    "query_text": "kecap asin, saus tiram, tepung maizena",
+    "reference_query_text": "kecap asin, saus tiram, tepung maizena",
+    "scenario": "known_item",
+    "source": "corpus_target",
+    "split": "dev",
+    "target_doc_id": "SR_015879",
+    "target_family_ids": [
+      "SR_015879"
+    ],
+    "target_family_key": "SR_015879:[\"kecap asin\",\"saus tiram\",\"tepung maizena\"]"
+  },
+  {
+    "expected_core_ingredients": [
+      "bawang merah",
+      "daging sapi",
+      "wortel"
+    ],
+    "family_id": "[\"bawang merah\",\"daging sapi\",\"wortel\"]",
+    "normalization_exact_match": true,
+    "observed_core_ingredients": [
+      "bawang merah",
+      "daging sapi",
+      "wortel"
+    ],
+    "query_id": "KI017",
+    "query_text": "bawang merah, daging sapi, wortel",
+    "reference_query_text": "bawang merah, daging sapi, wortel",
+    "scenario": "known_item",
+    "source": "corpus_target",
+    "split": "test",
+    "target_doc_id": "SR_021268",
+    "target_family_ids": [
+      "SR_021268"
+    ],
+    "target_family_key": "SR_021268:[\"bawang merah\",\"daging sapi\",\"wortel\"]"
+  },
+  {
+    "expected_core_ingredients": [
+      "bawang merah",
+      "bawang putih",
+      "kunyit"
+    ],
+    "family_id": "[\"bawang merah\",\"bawang putih\",\"kunyit\"]",
+    "normalization_exact_match": true,
+    "observed_core_ingredients": [
+      "bawang merah",
+      "bawang putih",
+      "kunyit"
+    ],
+    "query_id": "KI018",
+    "query_text": "bawang merah, bawang putih, kunyit",
+    "reference_query_text": "bawang merah, bawang putih, kunyit",
+    "scenario": "known_item",
+    "source": "corpus_target",
+    "split": "test",
+    "target_doc_id": "SR_046261",
+    "target_family_ids": [
+      "SR_046261"
+    ],
+    "target_family_key": "SR_046261:[\"bawang merah\",\"bawang putih\",\"kunyit\"]"
+  },
+  {
+    "expected_core_ingredients": [
+      "bawang putih",
+      "cabai merah",
+      "tomat"
+    ],
+    "family_id": "[\"bawang putih\",\"cabai merah\",\"tomat\"]",
+    "normalization_exact_match": true,
+    "observed_core_ingredients": [
+      "bawang putih",
+      "cabai merah",
+      "tomat"
+    ],
+    "query_id": "KI019",
+    "query_text": "bawang putih, cabai merah, tomat",
+    "reference_query_text": "bawang putih, cabai merah, tomat",
+    "scenario": "known_item",
+    "source": "corpus_target",
+    "split": "dev",
+    "target_doc_id": "SR_021805",
+    "target_family_ids": [
+      "SR_021805"
+    ],
+    "target_family_key": "SR_021805:[\"bawang putih\",\"cabai merah\",\"tomat\"]"
+  },
+  {
+    "expected_core_ingredients": [
+      "kemiri",
+      "margarin",
+      "serai"
+    ],
+    "family_id": "[\"kemiri\",\"margarin\",\"serai\"]",
+    "normalization_exact_match": true,
+    "observed_core_ingredients": [
+      "kemiri",
+      "margarin",
+      "serai"
+    ],
+    "query_id": "KI020",
+    "query_text": "kemiri, margarin, serai",
+    "reference_query_text": "kemiri, margarin, serai",
+    "scenario": "known_item",
+    "source": "corpus_target",
+    "split": "dev",
+    "target_doc_id": "SR_045594",
+    "target_family_ids": [
+      "SR_045594"
+    ],
+    "target_family_key": "SR_045594:[\"kemiri\",\"margarin\",\"serai\"]"
+  },
+  {
+    "expected_core_ingredients": [
+      "cabai hijau",
+      "ikan",
+      "margarin"
+    ],
+    "family_id": "[\"cabai hijau\",\"ikan\",\"margarin\"]",
+    "normalization_exact_match": true,
+    "observed_core_ingredients": [
+      "cabai hijau",
+      "ikan",
+      "margarin"
+    ],
+    "query_id": "KI021",
+    "query_text": "cabai hijau, ikan, margarin",
+    "reference_query_text": "cabai hijau, ikan, margarin",
+    "scenario": "known_item",
+    "source": "corpus_target",
+    "split": "dev",
+    "target_doc_id": "SR_023544",
+    "target_family_ids": [
+      "SR_023544"
+    ],
+    "target_family_key": "SR_023544:[\"cabai hijau\",\"ikan\",\"margarin\"]"
+  },
+  {
+    "expected_core_ingredients": [
+      "bawang merah",
+      "bawang putih",
+      "daging kambing"
+    ],
+    "family_id": "[\"bawang merah\",\"bawang putih\",\"daging kambing\"]",
+    "normalization_exact_match": true,
+    "observed_core_ingredients": [
+      "bawang merah",
+      "bawang putih",
+      "daging kambing"
+    ],
+    "query_id": "KI022",
+    "query_text": "bawang merah, bawang putih, daging kambing",
+    "reference_query_text": "bawang merah, bawang putih, daging kambing",
+    "scenario": "known_item",
+    "source": "corpus_target",
+    "split": "dev",
+    "target_doc_id": "SR_005129",
+    "target_family_ids": [
+      "SR_005129"
+    ],
+    "target_family_key": "SR_005129:[\"bawang merah\",\"bawang putih\",\"daging kambing\"]"
+  },
+  {
+    "expected_core_ingredients": [
+      "bawang merah",
+      "cabai merah",
+      "kecap asin"
+    ],
+    "family_id": "[\"bawang merah\",\"cabai merah\",\"kecap asin\"]",
+    "normalization_exact_match": true,
+    "observed_core_ingredients": [
+      "bawang merah",
+      "cabai merah",
+      "kecap asin"
+    ],
+    "query_id": "KI023",
+    "query_text": "bawang merah, cabai merah, kecap asin",
+    "reference_query_text": "bawang merah, cabai merah, kecap asin",
+    "scenario": "known_item",
+    "source": "corpus_target",
+    "split": "dev",
+    "target_doc_id": "SR_062941",
+    "target_family_ids": [
+      "SR_062941"
+    ],
+    "target_family_key": "SR_062941:[\"bawang merah\",\"cabai merah\",\"kecap asin\"]"
+  },
+  {
+    "expected_core_ingredients": [
+      "cabai merah",
+      "kemiri",
+      "telur"
+    ],
+    "family_id": "[\"cabai merah\",\"kemiri\",\"telur\"]",
+    "normalization_exact_match": true,
+    "observed_core_ingredients": [
+      "cabai merah",
+      "kemiri",
+      "telur"
+    ],
+    "query_id": "KI024",
+    "query_text": "cabai merah, kemiri, telur",
+    "reference_query_text": "cabai merah, kemiri, telur",
+    "scenario": "known_item",
+    "source": "corpus_target",
+    "split": "dev",
+    "target_doc_id": "SR_009692",
+    "target_family_ids": [
+      "SR_009692"
+    ],
+    "target_family_key": "SR_009692:[\"cabai merah\",\"kemiri\",\"telur\"]"
+  },
+  {
+    "expected_core_ingredients": [
+      "telur",
+      "tepung terigu"
+    ],
+    "family_id": "[\"telur\",\"tepung terigu\"]",
+    "normalization_exact_match": true,
+    "observed_core_ingredients": [
+      "telur",
+      "tepung terigu"
+    ],
+    "query_id": "KI025",
+    "query_text": "telur, tepung terigu",
+    "reference_query_text": "telur, tepung terigu",
+    "scenario": "known_item",
+    "source": "corpus_target",
+    "split": "dev",
+    "target_doc_id": "SR_017061",
+    "target_family_ids": [
+      "SR_017061"
+    ],
+    "target_family_key": "SR_017061:[\"telur\",\"tepung terigu\"]"
+  },
+  {
+    "expected_core_ingredients": [
+      "bawang merah",
+      "cabai rawit",
+      "serai"
+    ],
+    "family_id": "[\"bawang merah\",\"cabai rawit\",\"serai\"]",
+    "normalization_exact_match": true,
+    "observed_core_ingredients": [
+      "bawang merah",
+      "cabai rawit",
+      "serai"
+    ],
+    "query_id": "KI026",
+    "query_text": "bawang merah, cabai rawit, serai",
+    "reference_query_text": "bawang merah, cabai rawit, serai",
+    "scenario": "known_item",
+    "source": "corpus_target",
+    "split": "dev",
+    "target_doc_id": "SR_045201",
+    "target_family_ids": [
+      "SR_045201"
+    ],
+    "target_family_key": "SR_045201:[\"bawang merah\",\"cabai rawit\",\"serai\"]"
+  },
+  {
+    "expected_core_ingredients": [
+      "buncis",
+      "cabai merah",
+      "kecap manis"
+    ],
+    "family_id": "[\"buncis\",\"cabai merah\",\"kecap manis\"]",
+    "normalization_exact_match": true,
+    "observed_core_ingredients": [
+      "buncis",
+      "cabai merah",
+      "kecap manis"
+    ],
+    "query_id": "KI027",
+    "query_text": "buncis, cabai merah, kecap manis",
+    "reference_query_text": "buncis, cabai merah, kecap manis",
+    "scenario": "known_item",
+    "source": "corpus_target",
+    "split": "dev",
+    "target_doc_id": "SR_043731",
+    "target_family_ids": [
+      "SR_043731"
+    ],
+    "target_family_key": "SR_043731:[\"buncis\",\"cabai merah\",\"kecap manis\"]"
+  },
+  {
+    "expected_core_ingredients": [
+      "bawang merah",
+      "kunyit",
+      "tomat"
+    ],
+    "family_id": "[\"bawang merah\",\"kunyit\",\"tomat\"]",
+    "normalization_exact_match": true,
+    "observed_core_ingredients": [
+      "bawang merah",
+      "kunyit",
+      "tomat"
+    ],
+    "query_id": "KI028",
+    "query_text": "bawang merah, kunyit, tomat",
+    "reference_query_text": "bawang merah, kunyit, tomat",
+    "scenario": "known_item",
+    "source": "corpus_target",
+    "split": "test",
+    "target_doc_id": "SR_046045",
+    "target_family_ids": [
+      "SR_046045"
+    ],
+    "target_family_key": "SR_046045:[\"bawang merah\",\"kunyit\",\"tomat\"]"
+  },
+  {
+    "expected_core_ingredients": [
+      "bawang putih",
+      "daun bawang",
+      "daun jeruk"
+    ],
+    "family_id": "[\"bawang putih\",\"daun bawang\",\"daun jeruk\"]",
+    "normalization_exact_match": true,
+    "observed_core_ingredients": [
+      "bawang putih",
+      "daun bawang",
+      "daun jeruk"
+    ],
+    "query_id": "KI029",
+    "query_text": "bawang putih, daun bawang, daun jeruk",
+    "reference_query_text": "bawang putih, daun bawang, daun jeruk",
+    "scenario": "known_item",
+    "source": "corpus_target",
+    "split": "dev",
+    "target_doc_id": "SR_005836",
+    "target_family_ids": [
+      "SR_005836"
+    ],
+    "target_family_key": "SR_005836:[\"bawang putih\",\"daun bawang\",\"daun jeruk\"]"
+  },
+  {
+    "expected_core_ingredients": [
+      "bawang goreng",
+      "bawang merah",
+      "tomat"
+    ],
+    "family_id": "[\"bawang goreng\",\"bawang merah\",\"tomat\"]",
+    "normalization_exact_match": true,
+    "observed_core_ingredients": [
+      "bawang goreng",
+      "bawang merah",
+      "tomat"
+    ],
+    "query_id": "KI030",
+    "query_text": "bawang goreng, bawang merah, tomat",
+    "reference_query_text": "bawang goreng, bawang merah, tomat",
+    "scenario": "known_item",
+    "source": "corpus_target",
+    "split": "dev",
+    "target_doc_id": "SR_035285",
+    "target_family_ids": [
+      "SR_035285"
+    ],
+    "target_family_key": "SR_035285:[\"bawang goreng\",\"bawang merah\",\"tomat\"]"
+  },
+  {
+    "expected_core_ingredients": [
+      "bawang bombai",
+      "bawang putih",
+      "bunga lawang"
+    ],
+    "family_id": "[\"bawang bombai\",\"bawang putih\",\"bunga lawang\"]",
+    "normalization_exact_match": true,
+    "observed_core_ingredients": [
+      "bawang bombai",
+      "bawang putih",
+      "bunga lawang"
+    ],
+    "query_id": "KI031",
+    "query_text": "bawang bombai, bawang putih, bunga lawang",
+    "reference_query_text": "bawang bombai, bawang putih, bunga lawang",
+    "scenario": "known_item",
+    "source": "corpus_target",
+    "split": "dev",
+    "target_doc_id": "SR_045129",
+    "target_family_ids": [
+      "SR_045129"
+    ],
+    "target_family_key": "SR_045129:[\"bawang bombai\",\"bawang putih\",\"bunga lawang\"]"
+  },
+  {
+    "expected_core_ingredients": [
+      "bawang putih",
+      "cabai rawit",
+      "telur"
+    ],
+    "family_id": "[\"bawang putih\",\"cabai rawit\",\"telur\"]",
+    "normalization_exact_match": true,
+    "observed_core_ingredients": [
+      "bawang putih",
+      "cabai rawit",
+      "telur"
+    ],
+    "query_id": "KI032",
+    "query_text": "bawang putih, cabai rawit, telur",
+    "reference_query_text": "bawang putih, cabai rawit, telur",
+    "scenario": "known_item",
+    "source": "corpus_target",
+    "split": "dev",
+    "target_doc_id": "SR_058306",
+    "target_family_ids": [
+      "SR_058306"
+    ],
+    "target_family_key": "SR_058306:[\"bawang putih\",\"cabai rawit\",\"telur\"]"
+  },
+  {
+    "expected_core_ingredients": [
+      "ayam",
+      "saus sambal",
+      "tepung maizena"
+    ],
+    "family_id": "[\"ayam\",\"saus sambal\",\"tepung maizena\"]",
+    "normalization_exact_match": true,
+    "observed_core_ingredients": [
+      "ayam",
+      "saus sambal",
+      "tepung maizena"
+    ],
+    "query_id": "KI033",
+    "query_text": "ayam, saus sambal, tepung maizena",
+    "reference_query_text": "ayam, saus sambal, tepung maizena",
+    "scenario": "known_item",
+    "source": "corpus_target",
+    "split": "dev",
+    "target_doc_id": "SR_018673",
+    "target_family_ids": [
+      "SR_018673"
+    ],
+    "target_family_key": "SR_018673:[\"ayam\",\"saus sambal\",\"tepung maizena\"]"
+  },
+  {
+    "expected_core_ingredients": [
+      "kecap manis",
+      "saus tiram",
+      "tomat"
+    ],
+    "family_id": "[\"kecap manis\",\"saus tiram\",\"tomat\"]",
+    "normalization_exact_match": true,
+    "observed_core_ingredients": [
+      "kecap manis",
+      "saus tiram",
+      "tomat"
+    ],
+    "query_id": "KI034",
+    "query_text": "kecap manis, saus tiram, tomat",
+    "reference_query_text": "kecap manis, saus tiram, tomat",
+    "scenario": "known_item",
+    "source": "corpus_target",
+    "split": "dev",
+    "target_doc_id": "SR_020226",
+    "target_family_ids": [
+      "SR_020226"
+    ],
+    "target_family_key": "SR_020226:[\"kecap manis\",\"saus tiram\",\"tomat\"]"
+  },
+  {
+    "expected_core_ingredients": [
+      "cabai merah",
+      "daun bawang",
+      "terasi"
+    ],
+    "family_id": "[\"cabai merah\",\"daun bawang\",\"terasi\"]",
+    "normalization_exact_match": true,
+    "observed_core_ingredients": [
+      "cabai merah",
+      "daun bawang",
+      "terasi"
+    ],
+    "query_id": "KI035",
+    "query_text": "cabai merah, daun bawang, terasi",
+    "reference_query_text": "cabai merah, daun bawang, terasi",
+    "scenario": "known_item",
+    "source": "corpus_target",
+    "split": "dev",
+    "target_doc_id": "SR_012910",
+    "target_family_ids": [
+      "SR_012910"
+    ],
+    "target_family_key": "SR_012910:[\"cabai merah\",\"daun bawang\",\"terasi\"]"
+  },
+  {
+    "expected_core_ingredients": [
+      "daun jeruk",
+      "jintan",
+      "kecap manis"
+    ],
+    "family_id": "[\"daun jeruk\",\"jintan\",\"kecap manis\"]",
+    "normalization_exact_match": true,
+    "observed_core_ingredients": [
+      "daun jeruk",
+      "jintan",
+      "kecap manis"
+    ],
+    "query_id": "KI036",
+    "query_text": "daun jeruk, jintan, kecap manis",
+    "reference_query_text": "daun jeruk, jintan, kecap manis",
+    "scenario": "known_item",
+    "source": "corpus_target",
+    "split": "dev",
+    "target_doc_id": "SR_050931",
+    "target_family_ids": [
+      "SR_050931"
+    ],
+    "target_family_key": "SR_050931:[\"daun jeruk\",\"jintan\",\"kecap manis\"]"
+  },
+  {
+    "expected_core_ingredients": [
+      "bawang merah",
+      "bawang putih",
+      "minyak zaitun"
+    ],
+    "family_id": "[\"bawang merah\",\"bawang putih\",\"minyak zaitun\"]",
+    "normalization_exact_match": true,
+    "observed_core_ingredients": [
+      "bawang merah",
+      "bawang putih",
+      "minyak zaitun"
+    ],
+    "query_id": "KI037",
+    "query_text": "bawang merah, bawang putih, minyak zaitun",
+    "reference_query_text": "bawang merah, bawang putih, minyak zaitun",
+    "scenario": "known_item",
+    "source": "corpus_target",
+    "split": "dev",
+    "target_doc_id": "SR_033943",
+    "target_family_ids": [
+      "SR_033943"
+    ],
+    "target_family_key": "SR_033943:[\"bawang merah\",\"bawang putih\",\"minyak zaitun\"]"
+  },
+  {
+    "expected_core_ingredients": [
+      "bawang merah",
+      "cabai rawit",
+      "kentang"
+    ],
+    "family_id": "[\"bawang merah\",\"cabai rawit\",\"kentang\"]",
+    "normalization_exact_match": true,
+    "observed_core_ingredients": [
+      "bawang merah",
+      "cabai rawit",
+      "kentang"
+    ],
+    "query_id": "KI038",
+    "query_text": "bawang merah, cabai rawit, kentang",
+    "reference_query_text": "bawang merah, cabai rawit, kentang",
+    "scenario": "known_item",
+    "source": "corpus_target",
+    "split": "test",
+    "target_doc_id": "SR_002194",
+    "target_family_ids": [
+      "SR_002194"
+    ],
+    "target_family_key": "SR_002194:[\"bawang merah\",\"cabai rawit\",\"kentang\"]"
+  },
+  {
+    "expected_core_ingredients": [
+      "bawang merah",
+      "cabai rawit",
+      "ketumbar"
+    ],
+    "family_id": "[\"bawang merah\",\"cabai rawit\",\"ketumbar\"]",
+    "normalization_exact_match": true,
+    "observed_core_ingredients": [
+      "bawang merah",
+      "cabai rawit",
+      "ketumbar"
+    ],
+    "query_id": "KI039",
+    "query_text": "bawang merah, cabai rawit, ketumbar",
+    "reference_query_text": "bawang merah, cabai rawit, ketumbar",
+    "scenario": "known_item",
+    "source": "corpus_target",
+    "split": "dev",
+    "target_doc_id": "SR_034907",
+    "target_family_ids": [
+      "SR_034907"
+    ],
+    "target_family_key": "SR_034907:[\"bawang merah\",\"cabai rawit\",\"ketumbar\"]"
+  },
+  {
+    "expected_core_ingredients": [
+      "bawang putih",
+      "jagung",
+      "udang"
+    ],
+    "family_id": "[\"bawang putih\",\"jagung\",\"udang\"]",
+    "normalization_exact_match": true,
+    "observed_core_ingredients": [
+      "bawang putih",
+      "jagung",
+      "udang"
+    ],
+    "query_id": "KI040",
+    "query_text": "bawang putih, jagung, udang",
+    "reference_query_text": "bawang putih, jagung, udang",
+    "scenario": "known_item",
+    "source": "corpus_target",
+    "split": "dev",
+    "target_doc_id": "SR_014077",
+    "target_family_ids": [
+      "SR_014077"
+    ],
+    "target_family_key": "SR_014077:[\"bawang putih\",\"jagung\",\"udang\"]"
+  },
+  {
+    "expected_core_ingredients": [
+      "ayam",
+      "daun bawang",
+      "telur"
+    ],
+    "family_id": "[\"ayam\",\"daun bawang\",\"telur\"]",
+    "normalization_exact_match": true,
+    "observed_core_ingredients": [
+      "ayam",
+      "daun bawang",
+      "telur"
+    ],
+    "query_id": "KI041",
+    "query_text": "ayam, daun bawang, telur",
+    "reference_query_text": "ayam, daun bawang, telur",
+    "scenario": "known_item",
+    "source": "corpus_target",
+    "split": "test",
+    "target_doc_id": "SR_034645",
+    "target_family_ids": [
+      "SR_034645"
+    ],
+    "target_family_key": "SR_034645:[\"ayam\",\"daun bawang\",\"telur\"]"
+  },
+  {
+    "expected_core_ingredients": [
+      "bawang putih",
+      "putih telur",
+      "telur"
+    ],
+    "family_id": "[\"bawang putih\",\"putih telur\",\"telur\"]",
+    "normalization_exact_match": true,
+    "observed_core_ingredients": [
+      "bawang putih",
+      "putih telur",
+      "telur"
+    ],
+    "query_id": "KI042",
+    "query_text": "bawang putih, putih telur, telur",
+    "reference_query_text": "bawang putih, putih telur, telur",
+    "scenario": "known_item",
+    "source": "corpus_target",
+    "split": "dev",
+    "target_doc_id": "SR_000916",
+    "target_family_ids": [
+      "SR_000916"
+    ],
+    "target_family_key": "SR_000916:[\"bawang putih\",\"putih telur\",\"telur\"]"
+  },
+  {
+    "expected_core_ingredients": [
+      "bawang merah",
+      "kecap manis",
+      "santan"
+    ],
+    "family_id": "[\"bawang merah\",\"kecap manis\",\"santan\"]",
+    "normalization_exact_match": true,
+    "observed_core_ingredients": [
+      "bawang merah",
+      "kecap manis",
+      "santan"
+    ],
+    "query_id": "KI043",
+    "query_text": "bawang merah, kecap manis, santan",
+    "reference_query_text": "bawang merah, kecap manis, santan",
+    "scenario": "known_item",
+    "source": "corpus_target",
+    "split": "dev",
+    "target_doc_id": "SR_058409",
+    "target_family_ids": [
+      "SR_058409"
+    ],
+    "target_family_key": "SR_058409:[\"bawang merah\",\"kecap manis\",\"santan\"]"
+  },
+  {
+    "expected_core_ingredients": [
+      "bawang goreng",
+      "bawang putih",
+      "serai"
+    ],
+    "family_id": "[\"bawang goreng\",\"bawang putih\",\"serai\"]",
+    "normalization_exact_match": true,
+    "observed_core_ingredients": [
+      "bawang goreng",
+      "bawang putih",
+      "serai"
+    ],
+    "query_id": "KI044",
+    "query_text": "bawang goreng, bawang putih, serai",
+    "reference_query_text": "bawang goreng, bawang putih, serai",
+    "scenario": "known_item",
+    "source": "corpus_target",
+    "split": "dev",
+    "target_doc_id": "SR_060020",
+    "target_family_ids": [
+      "SR_060020"
+    ],
+    "target_family_key": "SR_060020:[\"bawang goreng\",\"bawang putih\",\"serai\"]"
+  },
+  {
+    "expected_core_ingredients": [
+      "bawang merah",
+      "bawang putih",
+      "mentega"
+    ],
+    "family_id": "[\"bawang merah\",\"bawang putih\",\"mentega\"]",
+    "normalization_exact_match": true,
+    "observed_core_ingredients": [
+      "bawang merah",
+      "bawang putih",
+      "mentega"
+    ],
+    "query_id": "KI045",
+    "query_text": "bawang merah, bawang putih, mentega",
+    "reference_query_text": "bawang merah, bawang putih, mentega",
+    "scenario": "known_item",
+    "source": "corpus_target",
+    "split": "dev",
+    "target_doc_id": "SR_046907",
+    "target_family_ids": [
+      "SR_046907"
+    ],
+    "target_family_key": "SR_046907:[\"bawang merah\",\"bawang putih\",\"mentega\"]"
+  },
+  {
+    "expected_core_ingredients": [
+      "bawang putih",
+      "cabai merah"
+    ],
+    "family_id": "[\"bawang putih\",\"cabai merah\"]",
+    "normalization_exact_match": true,
+    "observed_core_ingredients": [
+      "bawang putih",
+      "cabai merah"
+    ],
+    "query_id": "KI046",
+    "query_text": "bawang putih, cabai merah",
+    "reference_query_text": "bawang putih, cabai merah",
+    "scenario": "known_item",
+    "source": "corpus_target",
+    "split": "dev",
+    "target_doc_id": "SR_016451",
+    "target_family_ids": [
+      "SR_016451"
+    ],
+    "target_family_key": "SR_016451:[\"bawang putih\",\"cabai merah\"]"
+  },
+  {
+    "expected_core_ingredients": [
+      "cabai merah",
+      "kunyit",
+      "santan"
+    ],
+    "family_id": "[\"cabai merah\",\"kunyit\",\"santan\"]",
+    "normalization_exact_match": true,
+    "observed_core_ingredients": [
+      "cabai merah",
+      "kunyit",
+      "santan"
+    ],
+    "query_id": "KI047",
+    "query_text": "cabai merah, kunyit, santan",
+    "reference_query_text": "cabai merah, kunyit, santan",
+    "scenario": "known_item",
+    "source": "corpus_target",
+    "split": "test",
+    "target_doc_id": "SR_033455",
+    "target_family_ids": [
+      "SR_033455"
+    ],
+    "target_family_key": "SR_033455:[\"cabai merah\",\"kunyit\",\"santan\"]"
+  },
+  {
+    "expected_core_ingredients": [
+      "bawang putih",
+      "daun bawang",
+      "labu siam"
+    ],
+    "family_id": "[\"bawang putih\",\"daun bawang\",\"labu siam\"]",
+    "normalization_exact_match": true,
+    "observed_core_ingredients": [
+      "bawang putih",
+      "daun bawang",
+      "labu siam"
+    ],
+    "query_id": "KI048",
+    "query_text": "bawang putih, daun bawang, labu siam",
+    "reference_query_text": "bawang putih, daun bawang, labu siam",
+    "scenario": "known_item",
+    "source": "corpus_target",
+    "split": "test",
+    "target_doc_id": "SR_026901",
+    "target_family_ids": [
+      "SR_026901"
+    ],
+    "target_family_key": "SR_026901:[\"bawang putih\",\"daun bawang\",\"labu siam\"]"
+  }
+]

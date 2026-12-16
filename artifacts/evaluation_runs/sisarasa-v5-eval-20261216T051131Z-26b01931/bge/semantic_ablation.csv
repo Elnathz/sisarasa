@@ -1,0 +1,5 @@
+left,right,metric,split,query_count,family_count,wins,ties,losses,mean_delta
+SisaRasa Hybrid V2,SisaRasa Hybrid V1,AP@10,dev,36,35,1,35,0,0.002777777777777777
+SisaRasa Hybrid V2,SisaRasa Hybrid V1,nDCG@10,dev,36,35,9,24,3,0.005637330418138952
+SisaRasa Hybrid V2,SisaRasa Hybrid V1,AP@10,test,12,12,1,10,1,-0.0078670634920635
+SisaRasa Hybrid V2,SisaRasa Hybrid V1,nDCG@10,test,12,12,6,4,2,-0.010648385650582607
